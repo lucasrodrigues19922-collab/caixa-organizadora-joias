@@ -374,6 +374,31 @@
       box-shadow: var(--shadow-lg);
       border-color: var(--gold);
     }
+    .product-card.best-choice {
+      border: 2px solid var(--gold);
+      box-shadow: var(--shadow-lg);
+      background: linear-gradient(180deg, #fffdf8 0%, var(--surface) 60%);
+    }
+    .best-ribbon {
+      position: absolute;
+      top: 22px;
+      right: 22px;
+      z-index: 2;
+      background: linear-gradient(135deg, #d8b25e, #b98a2f);
+      color: #241a10;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      box-shadow: var(--shadow-sm);
+    }
+    .installment-strong {
+      margin-top: 2px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: #1d5c3a;
+    }
     .product-media {
       position: relative;
       background: #f9f5f0;
@@ -728,6 +753,12 @@
             <span>Garantia por defeito</span>
           </div>
         </div>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+          <span style="background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:0.82rem; font-weight:700; color:#231b18;">1. Escolha o modelo</span>
+          <span style="background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:0.82rem; font-weight:700; color:#231b18;">2. Informe a entrega</span>
+          <span style="background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:0.82rem; font-weight:700; color:#231b18;">3. Pague no Nubank</span>
+        </div>
       </div>
 
       <div class="hero-showcase">
@@ -759,10 +790,11 @@
 
         <div class="products-grid">
           <!-- MODELO 1 -->
-          <article class="product-card">
+          <article class="product-card best-choice">
             <div>
               <div class="product-media">
                 <span class="free-ship-badge">Frete grátis para todo o Brasil</span>
+                <span class="best-ribbon">★ MAIS ESCOLHIDO</span>
                 <img
                   id="img-main-1"
                   class="product-main-img"
@@ -788,7 +820,8 @@
                 <div>
                   <div class="product-price-box">
                     <div class="product-price">R$ 129,90</div>
-                    <div class="product-installments">Frete grátis para todo o Brasil • Até 10x sem juros no Nubank</div>
+                    <div class="installment-strong">ou 10x de R$ 12,99 sem juros</div>
+                    <div class="product-installments">Frete grátis para todo o Brasil • Pix, NuPay ou cartão no Nubank</div>
                   </div>
                   <button type="button" class="btn" style="width:100%" onclick="selecionarEIrParaEntrega('acrilico')">Selecionar e Informar Entrega</button>
                 </div>
@@ -827,9 +860,10 @@
                 <div>
                   <div class="product-price-box">
                     <div class="product-price">R$ 149,90</div>
-                    <div class="product-installments">Frete grátis para todo o Brasil • Até 10x sem juros no Nubank</div>
+                    <div class="installment-strong">ou 10x de R$ 14,99 sem juros</div>
+                    <div class="product-installments">Frete grátis para todo o Brasil • Pix, NuPay ou cartão no Nubank</div>
                   </div>
-                  <button type="button" class="btn" style="width:100%" onclick="selecionarEIrParaEntrega('couro')">Selecionar e Informar Entrega</button>
+                  <button type="button" class="btn btn-outline" style="width:100%" onclick="selecionarEIrParaEntrega('couro')">Selecionar e Informar Entrega</button>
                 </div>
               </div>
             </div>
@@ -865,9 +899,10 @@
                 <div>
                   <div class="product-price-box">
                     <div class="product-price">R$ 89,90</div>
-                    <div class="product-installments">Frete grátis para todo o Brasil • Até 10x sem juros no Nubank</div>
+                    <div class="installment-strong">ou 10x de R$ 8,99 sem juros</div>
+                    <div class="product-installments">Frete grátis para todo o Brasil • Pix, NuPay ou cartão no Nubank</div>
                   </div>
-                  <button type="button" class="btn" style="width:100%" onclick="selecionarEIrParaEntrega('portatil')">Selecionar e Informar Entrega</button>
+                  <button type="button" class="btn btn-outline" style="width:100%" onclick="selecionarEIrParaEntrega('portatil')">Selecionar e Informar Entrega</button>
                 </div>
               </div>
             </div>
@@ -1021,6 +1056,9 @@
 
                 <div class="field full" style="margin-top:6px;">
                   <button type="submit" class="btn" style="width:100%;">Confirmar Entrega e Liberar Pagamento Nubank</button>
+                  <p style="margin-top:8px; font-size:0.8rem; color:var(--muted); line-height:1.5;">
+                    🔒 Seus dados servem apenas para a etiqueta de envio. O pagamento acontece no ambiente seguro do <strong>Nubank</strong> — a loja não recebe nem guarda o seu cartão. Garantia de troca em 7 dias.
+                  </p>
                   <p id="formSyncStatus" style="margin-top:8px; font-size:0.86rem; font-weight:700; color:var(--rose);"></p>
                   <p style="margin-top:4px; font-size:0.78rem; color:var(--muted);">
                     Prefere preencher externamente? <a href="https://docs.google.com/forms/d/e/1FAIpQLScf3jMZB7B8nCgyiXV0DIzjw2jn2-q8BLnLDQ_eYZ6UB-2fCw/viewform" id="linkFormExterno" target="_blank" rel="noopener noreferrer">Abrir formulário oficial em nova aba</a>.
