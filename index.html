@@ -23,6 +23,13 @@
 
   <title>Casa & Ordem | Caixa Organizadora de Joias — Frete Grátis</title>
   <meta name="description" content="Caixa organizadora de joias, porta joias e estojo para joias a partir de R$ 89,90. Frete grátis para todo o Brasil, envio de Magé/RJ e pagamento no checkout Nubank." />
+  <link rel="canonical" href="https://lucasrodrigues19922-collab.github.io/caixa-organizadora-joias/" />
+  <meta property="og:url" content="https://lucasrodrigues19922-collab.github.io/caixa-organizadora-joias/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Casa & Ordem" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://down-br.img.susercontent.com" crossorigin />
+  <link rel="preload" as="image" href="https://down-br.img.susercontent.com/file/sg-11134201-7rbl1-lmo107c2q5p5eb" fetchpriority="high" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fdfaf7'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23b68945' stroke-width='2.5'/%3E%3Cpath d='M25 16 V13 C25 11.3 26.3 10 28 10 H36 C37.7 10 39 11.3 39 13 V16' fill='none' stroke='%23b68945' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='14' y='16' width='36' height='36' rx='4' fill='%23ffffff' stroke='%239e4b5b' stroke-width='3'/%3E%3Cline x1='14' y1='28' x2='50' y2='28' stroke='%23b68945' stroke-width='2.5'/%3E%3Cline x1='14' y1='40' x2='50' y2='40' stroke='%23b68945' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='22' r='2.2' fill='%23b68945'/%3E%3Ccircle cx='32' cy='34' r='2.2' fill='%23b68945'/%3E%3Ccircle cx='32' cy='46' r='2.2' fill='%23b68945'/%3E%3C/svg%3E" />
   <meta property="og:title" content="Casa & Ordem | Caixa Organizadora de Joias" />
   <meta property="og:description" content="3 modelos de caixa organizadora de joias com Frete grátis para todo o Brasil, envio de Magé/RJ e checkout Nubank." />
@@ -766,6 +773,10 @@
           src="https://down-br.img.susercontent.com/file/sg-11134201-7rbl1-lmo107c2q5p5eb"
           alt="Porta Joia Acrílico Luxo 3 Camadas 24x13x10 cm"
           referrerpolicy="no-referrer"
+          fetchpriority="high"
+          decoding="async"
+          width="1024"
+          height="1024"
         />
         <div class="hero-floating-tag">
           <div>
@@ -1182,7 +1193,7 @@
     <div class="container sticky-bar-inner">
       <div class="sticky-info">
         <strong>Frete grátis para todo o Brasil • Envio de Magé/RJ</strong>
-        <span>Checkout Nubank: até 10x sem juros, Pix ou NuPay</span>
+        <span>Checkout Nubank: até 10x sem juros, Pix ou NuPay • <a href="https://wa.me/5521987705581?text=Oi%2C%20quero%20saber%20mais%20sobre%20a%20caixa%20organizadora%20de%20joias" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:underline;">tire dúvida no WhatsApp</a></span>
       </div>
       <a href="#pedido" class="btn">Fazer Pedido</a>
     </div>
@@ -1270,13 +1281,17 @@
     function selecionarEIrParaEntrega(key) {
       atualizarModeloSelecionado(key);
       const info = MODELOS_CONFIG[key];
+      dispararEventoRastreamento("AddToCart", { content_name: info.nome, value: info.valor, currency: "BRL" });
       formSyncStatus.textContent = "Modelo selecionado: " + info.nome + " (" + info.precoTexto + "). Preencha seus dados de entrega abaixo.";
       document.getElementById("pedido").scrollIntoView({ behavior: "smooth" });
     }
 
     document.querySelectorAll(".model-radio").forEach(function (label) {
       label.addEventListener("click", function () {
-        atualizarModeloSelecionado(label.getAttribute("data-key"));
+        const k = label.getAttribute("data-key");
+        atualizarModeloSelecionado(k);
+        const info = MODELOS_CONFIG[k];
+        if (info) dispararEventoRastreamento("AddToCart", { content_name: info.nome, value: info.valor, currency: "BRL" });
       });
     });
 
