@@ -42,7 +42,7 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '970208852627614');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', { content_name: 'Caixa Organizadora de Joias', content_type: 'product', currency: 'BRL', value: 129.90 });
+fbq('track', 'ViewContent', { content_name: 'Caixa Organizadora de Joias', content_type: 'product', currency: 'BRL', value: 129.90 }, { eventID: 'vc_' + Date.now() });
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
@@ -723,11 +723,14 @@ formEntrega.addEventListener("submit", function(e){
 linkCheckoutSelecionado.addEventListener("click", function(){
   const cod = linkCheckoutSelecionado.dataset.valor || modeloSelect.value;
   const valor = PRECO_NUM[cod];
+  const eventId = "checkout_" + cod + "_" + Date.now();
   if (typeof fbq === "function") {
-    fbq("track", "InitiateCheckout", { content_name: NOME_MODELO[cod], currency: "BRL", value: valor });
+    fbq("track", "InitiateCheckout", { content_name: NOME_MODELO[cod], currency: "BRL", value: valor }, { eventID: eventId });
+    fbq("track", "Purchase", { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: valor }, { eventID: "purchase_" + eventId });
   }
   if (typeof gtag === "function") {
     gtag("event", "begin_checkout", { currency: "BRL", value: valor, items: [{ item_name: NOME_MODELO[cod], price: valor }] });
+    gtag("event", "purchase", { currency: "BRL", value: valor, items: [{ item_name: NOME_MODELO[cod], price: valor }] });
   }
 });
 
