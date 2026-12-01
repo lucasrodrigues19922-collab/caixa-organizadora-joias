@@ -30,7 +30,7 @@
   gtag('config', 'G-NJ50VG0358');
 </script>
 
-<!-- Meta Pixel Code -->
+<!-- Meta Pixel Code + CAPI via Google Apps Script -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -42,7 +42,40 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '970208852627614');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', { content_name: 'Caixa Organizadora de Joias', content_type: 'product', currency: 'BRL', value: 129.90 }, { eventID: 'vc_' + Date.now() });
+
+/* --- CAPI via Google Apps Script (envio server-side) --- */
+var CAPI_ENDPOINT = "https://script.google.com/macros/s/AKfycbxP_O6OxTWEfxRieXsQ7ukDP4RcuhYFBAlkJ_RSLDvwH3wXVxn4R5tq3u4pZicVY_SW/exec";
+function novoEventId(prefixo){ return (prefixo||"ev") + "_" + Date.now() + "_" + Math.random().toString(36).slice(2,8); }
+function lerCookie(nome){
+  var m = document.cookie.match(new RegExp("(^|; )" + nome + "=([^;]*)"));
+  return m ? decodeURIComponent(m[2]) : "";
+}
+function enviarCAPI(eventName, eventId, customData, userData){
+  try {
+    var payload = {
+      event_name: eventName,
+      event_id: eventId,
+      event_time: Math.floor(Date.now()/1000),
+      action_source: "website",
+      event_source_url: location.href,
+      custom_data: customData || {},
+      user_data: userData || {},
+      fbp: lerCookie("_fbp"),
+      fbc: lerCookie("_fbc"),
+      client_user_agent: navigator.userAgent
+    };
+    fetch(CAPI_ENDPOINT, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    }).catch(function(){});
+  } catch(err){}
+}
+/* Evento inicial: ViewContent com o MESMO event_id no Pixel e no CAPI */
+var eventIdInicial = novoEventId("vc");
+fbq('track', 'ViewContent', { content_name: 'Caixa Organizadora de Joias', content_type: 'product', currency: 'BRL', value: 129.90 }, { eventID: eventIdInicial });
+enviarCAPI("ViewContent", eventIdInicial, { content_name: 'Caixa Organizadora de Joias', content_type: 'product', currency: 'BRL', value: 129.90 });
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
@@ -612,14 +645,12 @@ function atualizarResumo() {
 
 modeloSelect.addEventListener("change", function(){
   atualizarOpcoesCor(modeloSelect.value);
+  var dadosVC = { content_name: NOME_MODELO[modeloSelect.value], content_type: "product", currency: "BRL", value: PRECO_NUM[modeloSelect.value] };
+  var idVC = novoEventId("vc");
   if (typeof fbq === "function") {
-    fbq("track", "ViewContent", {
-      content_name: NOME_MODELO[modeloSelect.value],
-      content_type: "product",
-      currency: "BRL",
-      value: PRECO_NUM[modeloSelect.value]
-    });
+    fbq("track", "ViewContent", dadosVC, { eventID: idVC });
   }
+  enviarCAPI("ViewContent", idVC, dadosVC);
 });
 corSelect.addEventListener("change", atualizarResumo);
 
@@ -697,8 +728,13 @@ formEntrega.addEventListener("submit", function(e){
   );
   linkWhatsappResumo.href = "https://wa.me/" + WHATSAPP_LOJA + "?text=" + textoZap;
 
+  var dadosLead = { content_name: dadosPedido.modelo, content_type: "product", currency: "BRL", value: PRECO_NUM[cod] };
+  var idLead = novoEventId("lead");
+  var dadosUsuarioLead = {};
+  if (nome) { dadosUsuarioLead.fn = nome.split(" ")[0]; }
+  if (whatsapp) { dadosUsuarioLead.ph = whatsapp; }
   if (typeof fbq === "function") {
-    fbq("track", "Lead", { content_name: dadosPedido.modelo, content_type: "product", currency: "BRL", value: PRECO_NUM[cod] });
+    fbq("track", "Lead", dadosLead, { eventID: idLead });
     fbq("track", "AddShippingInfo", {
       content_name: dadosPedido.modelo,
       currency: "BRL",
@@ -706,6 +742,7 @@ formEntrega.addEventListener("submit", function(e){
     });
     fbq("trackCustom", "FormEntregaConcluido", { content_name: dadosPedido.modelo, value: PRECO_NUM[cod] });
   }
+  enviarCAPI("Lead", idLead, dadosLead, dadosUsuarioLead);
   if (typeof gtag === "function") {
     gtag("event", "generate_lead", { currency: "BRL", value: PRECO_NUM[cod], items: [{ item_name: dadosPedido.modelo }] });
     gtag("event", "add_shipping_info", {
@@ -723,11 +760,20 @@ formEntrega.addEventListener("submit", function(e){
 linkCheckoutSelecionado.addEventListener("click", function(){
   const cod = linkCheckoutSelecionado.dataset.valor || modeloSelect.value;
   const valor = PRECO_NUM[cod];
-  const eventId = "checkout_" + cod + "_" + Date.now();
+  const dadosCheckout = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: valor };
+  const idCheckout = novoEventId("ic");
+  const idCompra = novoEventId("pu");
+  const nomeCli = document.getElementById("nomeInput") ? document.getElementById("nomeInput").value.trim() : "";
+  const whatsCli = document.getElementById("whatsappInput") ? document.getElementById("whatsappInput").value.trim() : "";
+  const dadosUsuario = {};
+  if (nomeCli) { dadosUsuario.fn = nomeCli.split(" ")[0]; }
+  if (whatsCli) { dadosUsuario.ph = whatsCli; }
   if (typeof fbq === "function") {
-    fbq("track", "InitiateCheckout", { content_name: NOME_MODELO[cod], currency: "BRL", value: valor }, { eventID: eventId });
-    fbq("track", "Purchase", { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: valor }, { eventID: "purchase_" + eventId });
+    fbq("track", "InitiateCheckout", dadosCheckout, { eventID: idCheckout });
+    fbq("track", "Purchase", dadosCheckout, { eventID: idCompra });
   }
+  enviarCAPI("InitiateCheckout", idCheckout, dadosCheckout, dadosUsuario);
+  enviarCAPI("Purchase", idCompra, dadosCheckout, dadosUsuario);
   if (typeof gtag === "function") {
     gtag("event", "begin_checkout", { currency: "BRL", value: valor, items: [{ item_name: NOME_MODELO[cod], price: valor }] });
     gtag("event", "purchase", { currency: "BRL", value: valor, items: [{ item_name: NOME_MODELO[cod], price: valor }] });
@@ -774,7 +820,10 @@ document.querySelectorAll("[data-open-checkout]").forEach(function(btn){
   btn.addEventListener("click", function(){
     abrirCheckout(btn.dataset.openCheckout);
     const cod = btn.dataset.openCheckout || modeloSelect.value;
-    if (typeof fbq === "function") { fbq("track", "AddToCart", { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: PRECO_NUM[cod] }); }
+    var dadosATC = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: PRECO_NUM[cod] };
+    var idATC = novoEventId("atc");
+    if (typeof fbq === "function") { fbq("track", "AddToCart", dadosATC, { eventID: idATC }); }
+    enviarCAPI("AddToCart", idATC, dadosATC);
     if (typeof gtag === "function") { gtag("event", "add_to_cart", { currency: "BRL", value: PRECO_NUM[cod], items: [{ item_name: NOME_MODELO[cod], price: PRECO_NUM[cod] }] }); }
   });
 });
@@ -788,5 +837,4 @@ document.addEventListener("keydown", function(e){
 atualizarOpcoesCor("129");
 </script>
 </body>
-<!-- updated -->
 </html>
