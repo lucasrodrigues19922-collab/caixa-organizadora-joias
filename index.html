@@ -570,7 +570,7 @@ footer a{color:var(--accent2);text-decoration:underline}
 
 <script>
 /* Configure aqui a URL do seu Google Apps Script Web App ou chave Web3Forms, se desejar envio automático */
-const ENDPOINT_PEDIDOS = "";
+const ENDPOINT_PEDIDOS = "https://script.google.com/macros/s/AKfycby4bZ-Whl7bEDuGNKuJhWQDOxhYJT63gOA_nufAqH3qnfGHOm1C2DFKg2ZmdPKfS1eypw/exec";
 const WHATSAPP_LOJA = "5521995179870";
 
 const CHECKOUT = {
@@ -712,7 +712,7 @@ formEntrega.addEventListener("submit", function(e){
     fetch(ENDPOINT_PEDIDOS, {
       method: "POST",
       mode: "no-cors",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(dadosPedido)
     }).catch(function(){});
   }
