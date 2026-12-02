@@ -755,6 +755,9 @@ formEntrega.addEventListener("submit", function(e){
   msgOk.style.display = "block";
   checkoutBox.classList.add("visivel");
   checkoutBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  setTimeout(function(){
+    window.open(CHECKOUT[cod], "_blank");
+  }, 800);
 });
 
 linkCheckoutSelecionado.addEventListener("click", function(){
