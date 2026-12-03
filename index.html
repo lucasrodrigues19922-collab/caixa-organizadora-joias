@@ -189,6 +189,13 @@
   .rating-big{display:flex;align-items:baseline;gap:10px;margin:6px 0 18px}
   .rating-big b{font-size:34px;color:var(--accent)}
   .rating-big span{color:var(--muted);font-size:15px}
+  /* fotos de clientes */
+  .client-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:4px 0 20px}
+  .client-photos figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .client-photos img{width:100%;aspect-ratio:1/1;object-fit:contain;background:var(--surface2)}
+  .client-photos figcaption{padding:10px 12px;font-size:13px;line-height:1.45;color:var(--muted)}
+  .client-photos figcaption b{color:var(--ink);display:block;font-size:13.5px}
+  .client-photos figcaption .stars{color:var(--accent);font-weight:800;letter-spacing:2px}
   .guar{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
   .guar .ic{width:46px;height:46px;border-radius:13px;background:var(--green-soft);display:grid;place-items:center;margin-bottom:13px}
   .guar h3{font-size:22px;margin-bottom:7px}
@@ -233,6 +240,8 @@
     .builder{grid-template-columns:1fr}
     .summary{position:static}
     .guarantees{grid-template-columns:1fr}
+    .reviews{grid-template-columns:1fr}
+    .client-photos{grid-template-columns:repeat(2,1fr)}
     .fit ul{grid-template-columns:1fr}
     .cmp-table{display:none}
     .cmp-cards{display:block}
@@ -584,6 +593,17 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
       <p>O modelo de acrílico 3 camadas é o mesmo que você vê aqui — e lá fora ele já foi testado por milhares de clientes.</p>
     </div>
     <div class="rating-big"><b>★ 4,8</b><span>de 5 · 2,6 mil avaliações · 5 mil+ vendidos no anúncio do fornecedor na Shopee</span></div>
+    <h3 style="margin-bottom:14px">Fotos reais de quem já usa</h3>
+    <div class="client-photos">
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820lx-msjsj9jr26f88b" alt="Caixa acrílico 3 camadas aberta, cheia de anéis, colares e pulseiras" loading="lazy"><figcaption><b>ericamoraes234</b><span class="stars">★★★★★</span><br>“Excelente! Qualidade muito boa, um produto de ótimo custo-benefício.”</figcaption></figure>
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820l5-msjsj9kqhlad71" alt="Caixa acrílico 3 camadas aberta em outro ângulo, cheia de joias" loading="lazy"><figcaption><b>ericamoraes234</b><span class="stars">★★★★★</span><br>Outro ângulo da mesma caixa, com as 3 camadas abertas.</figcaption></figure>
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820l9-msjsj9jsdxqf79" alt="Vista de cima da caixa acrílico com anéis na camada superior e colares nas gavetas" loading="lazy"><figcaption><b>ericamoraes234</b><span class="stars">★★★★★</span><br>Vista de cima: anéis em cima, colares e pulseiras nas gavetas.</figcaption></figure>
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820l6-mt860783sw01b6" alt="Caixa acrílico aberta vista de cima, com brincos, anéis e colares organizados" loading="lazy"><figcaption><b>alexiama1</b><span class="stars">★★★★★</span><br>“Minhas coisas couberam perfeitamente na caixa, é maior do que imaginei e é linda!”</figcaption></figure>
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820m6-mth4i8lnpedf4e" alt="Caixa acrílico aberta com anéis nas ranhuras e relógios na gaveta inferior" loading="lazy"><figcaption><b>dessa070188</b><span class="stars">★★★★★</span><br>“Ótimo, deu pra guardar todas as bijus que tenho.”</figcaption></figure>
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820m3-mtk2p7hm0uf415" alt="Camada superior da caixa cheia de brincos e anéis" loading="lazy"><figcaption><b>rayane.r.martins</b><span class="stars">★★★★★</span><br>“Simplesmente perfeito!”</figcaption></figure>
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820l9-mspq1cybk3yc7c" alt="Caixa acrílico rosa de 3 gavetas com anéis e colar" loading="lazy"><figcaption><b>clariceribeiro384</b><span class="stars">★★★★★</span><br>“Bem espaçoso, cabe bastante coisa.”</figcaption></figure>
+      <figure><img src="https://down-br.img.susercontent.com/file/br-11134103-820m9-mtn3hbwuuhvn3f" alt="Caixa acrílico bege com tampa transparente e anéis visíveis na camada superior" loading="lazy"><figcaption><b>i6jc4pla06</b><span class="stars">★★★★★</span><br>“Chegou rápido, bem embalado, boa qualidade, o espaço dele é ótimo.”</figcaption></figure>
+    </div>
     <div class="reviews">
       <article class="review"><div class="stars">★★★★★</div><p>“Gostei do tamanho, das divisões e aparência. Tb achei prático para abrir e fechar. Chegou rapido e bem embalado!”</p><div class="who">Joseane O. · Shopee · 5 estrelas</div></article>
       <article class="review"><div class="stars">★★★★★</div><p>“Chegou muito rápido, amei. Coube todas as minhas bijus.”</p><div class="who">Carlinha A. · Shopee · 5 estrelas</div></article>
@@ -592,7 +612,7 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
       <article class="review"><div class="stars">★★★★★</div><p>“Ficou muito funcional de achar as coisas, além de ser bonito.”</p><div class="who">Cliente Shopee · 5 estrelas</div></article>
       <article class="review"><div class="stars">★★★★★</div><p>“Essa é a segunda que compro, talvez ainda precise comprar a terceira.”</p><div class="who">Cliente Shopee · 5 estrelas</div></article>
     </div>
-    <p style="margin-top:16px;color:var(--muted);font-size:13.5px;line-height:1.5">As avaliações acima são do mesmo modelo de acrílico 3 camadas no anúncio do nosso fornecedor na Shopee. A sua compra aqui é direta com a Caixas de Joias: atendimento no WhatsApp, pagamento no Mercado Pago e envio de Magé/RJ com embalagem reforçada.</p>
+    <p style="margin-top:16px;color:var(--muted);font-size:13.5px;line-height:1.5">As avaliações e as fotos acima são do mesmo modelo de acrílico 3 camadas no anúncio do nosso fornecedor na Shopee, enviadas pelas próprias clientes. A sua compra aqui é direta com a Caixas de Joias: atendimento no WhatsApp, pagamento no Mercado Pago e envio de Magé/RJ com embalagem reforçada.</p>
   </div>
 </section>
 
