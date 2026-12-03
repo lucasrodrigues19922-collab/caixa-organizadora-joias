@@ -731,7 +731,7 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
   var ENDPOINT_PEDIDOS = "https://script.google.com/macros/s/AKfycby4bZ-Whl7bEDuGNKuJhWQDOxhYJT63gOA_nufAqH3qnfGHOm1C2DFKg2ZmdPKfS1eypw/exec";
   var WHATSAPP_LOJA = "5521995179870";
   var WA_BASE = "https://wa.me/5521995179870";
-  var CHECKOUT = {
+  var CHECKOUT = { /* links fixos antigos (mpago.la) — não usados mais desde o checkout novo via Apps Script, mantidos só como referência */
     "89": "https://mpago.la/16pFMo9",
     "129": "https://mpago.la/1XSb7p9",
     "149": "https://mpago.la/24ixGMd"
@@ -859,13 +859,9 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
     document.getElementById("kitHint").style.display = state.model === "acrilico" ? "" : "none";
     var qn = document.getElementById("qtyNote");
     if (qn) {
-      if (state.qty > 1) {
-        qn.style.display = "block";
-        qn.innerHTML = "Atenção: o link do Mercado Pago é para <b>1 unidade (" + fmt(p.price) + ")</b>. Para " + state.qty + " unidades (total " + fmt(p.price * state.qty) + "), conclua um pagamento por unidade no checkout, ou fale no WhatsApp para fechar o kit de uma vez.";
-      } else {
-        qn.style.display = "none";
-        qn.innerHTML = "";
-      }
+      /* Checkout novo: cobra o total do pedido (quantidade incluída), sem aviso de 1 unidade. */
+      qn.style.display = "none";
+      qn.innerHTML = "";
     }
     document.querySelectorAll(".model-opt").forEach(function(o){
       o.setAttribute("aria-checked", o.getAttribute("data-model") === state.model ? "true" : "false");
@@ -990,11 +986,20 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
     var total = totalPrice();
 
     /* Salva o pedido na planilha (mesmo endpoint e campos do original, + quantidade/total).
-       Endereço completo e número não são mais obrigatórios no site: combinados no WhatsApp. */
+       Endereço completo e número não são mais obrigatórios no site: combinados no WhatsApp.
+       O ID do pedido é gerado aqui no site (mesmo formato do Apps Script) e enviado
+       como id_pedido, para o checkout novo amarrar o pagamento a este pedido.
+       valor = total do pedido (quantidade incluída): é o valor que o checkout cobra. */
+    var orderId = (function(){
+      var now = new Date();
+      function pad(n){ return String(n).padStart(2, "0"); }
+      return "" + now.getFullYear() + pad(now.getMonth() + 1) + pad(now.getDate()) + pad(now.getHours()) + pad(now.getMinutes()) + pad(now.getSeconds()) + "-" + Math.floor(Math.random() * 9000 + 1000);
+    })();
     var dadosPedido = {
+      id_pedido: orderId,
       modelo: NOME_MODELO[cod],
       cor: state.color,
-      valor: fmt(p.price),
+      valor: fmt(total),
       valor_total: fmt(total),
       quantidade: state.qty,
       frete: "Frete grátis para todo o Brasil",
@@ -1062,13 +1067,11 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
     }
 
     var ok = document.getElementById("formOk");
-    if (state.qty > 1) {
-      ok.textContent = "✓ Pedido registrado! O link do Mercado Pago é para 1 unidade (" + fmt(p.price) + "). Para " + state.qty + " unidades, conclua um pagamento por unidade no checkout, ou use o WhatsApp abaixo para fechar o kit.";
-    } else {
-      ok.textContent = "✓ Pedido registrado! Abrindo o checkout do Mercado Pago para pagar " + fmt(total) + " com Pix ou cartão — frete grátis.";
-    }
+    ok.textContent = "✓ Pedido registrado! Abrindo o checkout do Mercado Pago para pagar " + fmt(total) + " com Pix ou cartão — frete grátis.";
     ok.classList.add("show");
-    setTimeout(function(){ window.open(CHECKOUT[cod], "_blank", "noopener"); }, 900);
+    /* Checkout novo: o Apps Script cria a preferência com external_reference = ID do pedido
+       e redireciona para o Mercado Pago. Os links fixos mpago.la não são mais usados aqui. */
+    setTimeout(function(){ window.open(ENDPOINT_PEDIDOS + "?checkout=1&pedido=" + encodeURIComponent(orderId), "_blank", "noopener"); }, 900);
   });
 
   /* --- Comprar pelo WhatsApp: CTA principal. O vendedor manda o link do
