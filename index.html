@@ -123,7 +123,7 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Vocês enviam para todo o Brasil?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Frete grátis para todo o Brasil, com envio direto de Magé/RJ para o endereço informado nos dados de entrega." } },
-        { "@type": "Question", "name": "Como faço para encomendar?", "acceptedAnswer": { "@type": "Answer", "text": "Primeiro preencha os dados de entrega. Depois escolha o modelo e pague no checkout seguro do Nubank com frete grátis para todo o Brasil." } },
+        { "@type": "Question", "name": "Como faço para encomendar?", "acceptedAnswer": { "@type": "Answer", "text": "Primeiro preencha os dados de entrega. Depois escolha o modelo e pague no checkout seguro do Mercado Pago com frete grátis para todo o Brasil." } },
         { "@type": "Question", "name": "Qual o prazo de envio?", "acceptedAnswer": { "@type": "Answer", "text": "O pedido tem frete grátis para todo o Brasil e é enviado de Magé/RJ depois da confirmação. O prazo de entrega depende do CEP de destino." } },
         { "@type": "Question", "name": "E se o produto chegar com defeito?", "acceptedAnswer": { "@type": "Answer", "text": "Você tem 7 dias para solicitar a troca por defeito." } },
         { "@type": "Question", "name": "Como escolho o modelo certo?", "acceptedAnswer": { "@type": "Answer", "text": "Acrílico 3 camadas para ver tudo sem abrir, couro 2 camadas para um visual mais elegante e porta joias portátil para viagem." } },
@@ -292,7 +292,7 @@ footer a{color:var(--accent2);text-decoration:underline}
         <span class="badge free-ship">Frete grátis para todo o Brasil</span>
         <span class="badge">Enviado de Magé/RJ</span>
         <span class="badge">Troca em 7 dias por defeito</span>
-        <span class="badge">Pagamento no Nubank</span>
+        <span class="badge">Pagamento no Mercado Pago</span>
       </div>
       <h1>Caixa Organizadora de Joias: organize suas peças sem embolar</h1>
       <p class="gancho">Chega de colares embolados e bijuterias perdidas.</p>
@@ -446,7 +446,7 @@ footer a{color:var(--accent2);text-decoration:underline}
   <div class="wrap">
     <h2 class="section-title" style="text-align:center">Como funciona</h2>
     <div class="how-box">
-      <p>1. Preencha seus dados de entrega. 2. Escolha o modelo e pague no checkout seguro do Nubank com <strong>frete grátis para todo o Brasil</strong>. Enviamos direto de Magé/RJ.</p>
+      <p>1. Preencha seus dados de entrega. 2. Escolha o modelo e pague no checkout seguro do Mercado Pago com <strong>frete grátis para todo o Brasil</strong>. Enviamos direto de Magé/RJ.</p>
       <button class="btn" type="button" data-open-checkout="129">COMEÇAR ENCOMENDA</button>
     </div>
   </div>
@@ -456,7 +456,7 @@ footer a{color:var(--accent2);text-decoration:underline}
   <div class="wrap">
     <h2 class="section-title">Perguntas frequentes</h2>
     <details><summary>Vocês enviam para todo o Brasil?</summary><p>Sim. Frete grátis para todo o Brasil, com envio direto de Magé/RJ para o endereço informado nos dados de entrega.</p></details>
-    <details><summary>Como faço para encomendar?</summary><p>Primeiro preencha os dados de entrega. Depois escolha o modelo e pague no checkout seguro do Nubank com frete grátis para todo o Brasil.</p></details>
+    <details><summary>Como faço para encomendar?</summary><p>Primeiro preencha os dados de entrega. Depois escolha o modelo e pague no checkout seguro do Mercado Pago com frete grátis para todo o Brasil.</p></details>
     <details><summary>Qual o prazo de envio?</summary><p>O pedido tem frete grátis para todo o Brasil e é enviado de Magé/RJ depois da confirmação. O prazo de entrega depende do CEP de destino.</p></details>
     <details><summary>E se o produto chegar com defeito?</summary><p>Você tem 7 dias para solicitar a troca por defeito.</p></details>
     <details><summary>Como escolho o modelo certo?</summary><p>Acrílico 3 camadas para ver tudo sem abrir, couro 2 camadas para um visual mais elegante e porta joias portátil para viagem.</p></details>
@@ -546,10 +546,10 @@ footer a{color:var(--accent2);text-decoration:underline}
       <button class="btn" type="submit" style="width:100%">SALVAR ENTREGA E IR PARA PAGAMENTO</button>
     </form>
 
-    <div class="msg-ok" id="msgOk">Dados de entrega registrados! Conclua o pagamento no checkout do Nubank abaixo.</div>
+    <div class="msg-ok" id="msgOk">Dados de entrega registrados! Conclua o pagamento no checkout do Mercado Pago abaixo.</div>
 
     <div class="checkout-box" id="checkoutBox">
-      <span class="step-tag">Passo 2: Pagamento no Nubank</span>
+      <span class="step-tag">Passo 2: Pagamento no Mercado Pago</span>
       <a class="modal-option" id="linkCheckoutSelecionado" data-checkout-ativo href="#" target="_blank" rel="noopener">
         <span id="textoCheckoutSelecionado">Pagar Acrílico 3 camadas</span>
         <b id="precoCheckoutSelecionado">R$ 129,90</b>
@@ -564,7 +564,7 @@ footer a{color:var(--accent2);text-decoration:underline}
       </a>
     </div>
 
-    <p class="modal-nota">Pagamento seguro no checkout Nubank · Frete grátis para todo o Brasil · Envio direto de Magé/RJ.</p>
+    <p class="modal-nota">Pagamento seguro no checkout Mercado Pago · Frete grátis para todo o Brasil · Envio direto de Magé/RJ.</p>
   </div>
 </div>
 
@@ -574,9 +574,9 @@ const ENDPOINT_PEDIDOS = "https://script.google.com/macros/s/AKfycby4bZ-Whl7bEDu
 const WHATSAPP_LOJA = "5521995179870";
 
 const CHECKOUT = {
-  "89": "https://checkout.nubank.com.br/EDKSKePTCKe8urap",
-  "129": "https://checkout.nubank.com.br/G7g7RObN4ye8urap",
-  "149": "https://checkout.nubank.com.br/tDIoSRic2je8urap"
+  "89": "https://mpago.la/16pFMo9",
+  "129": "https://mpago.la/1XSb7p9",
+  "149": "https://mpago.la/24ixGMd"
 };
 const NOME_MODELO = {
   "89": "Portátil para viagem",
