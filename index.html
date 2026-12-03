@@ -1070,8 +1070,13 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
     ok.textContent = "✓ Pedido registrado! Abrindo o checkout do Mercado Pago para pagar " + fmt(total) + " com Pix ou cartão — frete grátis.";
     ok.classList.add("show");
     /* Checkout novo: o Apps Script cria a preferência com external_reference = ID do pedido
-       e redireciona para o Mercado Pago. Os links fixos mpago.la não são mais usados aqui. */
-    setTimeout(function(){ window.open(ENDPOINT_PEDIDOS + "?checkout=1&pedido=" + encodeURIComponent(orderId), "_blank", "noopener"); }, 900);
+       e redireciona para o Mercado Pago. Os links fixos mpago.la não são mais usados aqui.
+       Se o navegador bloquear a janela nova, abre o checkout na mesma aba. */
+    var checkoutUrl = ENDPOINT_PEDIDOS + "?checkout=1&pedido=" + encodeURIComponent(orderId);
+    setTimeout(function(){
+      var w = window.open(checkoutUrl, "_blank", "noopener");
+      if (!w) { window.location.href = checkoutUrl; }
+    }, 900);
   });
 
   /* --- Comprar pelo WhatsApp: CTA principal. O vendedor manda o link do
