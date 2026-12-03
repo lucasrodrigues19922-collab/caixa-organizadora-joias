@@ -289,14 +289,14 @@ footer a{color:var(--accent2);text-decoration:underline}
   <div class="wrap hero-grid">
     <div>
       <div class="badges-row">
-        <span class="badge free-ship">Frete grátis para todo o Brasil</span>
-        <span class="badge">Enviado de Magé/RJ</span>
-        <span class="badge">Troca em 7 dias por defeito</span>
-        <span class="badge">Pagamento no Mercado Pago</span>
+        <span class="badge free-ship">🚚 Frete grátis para todo o Brasil</span>
+        <span class="badge">📦 Enviado de Magé/RJ</span>
+        <span class="badge">🔄 Troca em 7 dias por defeito</span>
+        <span class="badge">💳 Pagamento no Mercado Pago</span>
       </div>
       <h1>Caixa Organizadora de Joias: organize suas peças sem embolar</h1>
       <p class="gancho">Chega de colares embolados e bijuterias perdidas.</p>
-      <p class="lead">3 modelos para brincos, anéis e colares com <strong>frete grátis para todo o Brasil</strong>: acrílico de 3 camadas, couro de 2 camadas e porta joias portátil para viagem. Primeiro você informa os dados de entrega, depois escolhe o modelo e paga.</p>
+      <p class="lead">3 modelos para brincos, anéis e colares com <strong>frete grátis para todo o Brasil</strong>: acrílico de 3 camadas (R$ 129,90), couro de 2 camadas (R$ 149,90) e porta joias portátil (R$ 89,90). Primeiro você informa a entrega, depois escolhe e paga no Mercado Pago.</p>
       <div class="hero-actions">
         <button class="btn" type="button" data-open-checkout="129">FAZER ENCOMENDA</button>
         <a class="btn secondary" href="#modelos">Ver os 3 modelos</a>
@@ -482,7 +482,7 @@ footer a{color:var(--accent2);text-decoration:underline}
 
 <div class="sticky">
   <div class="sticky-inner">
-    <div class="sticky-text">Frete grátis para todo o Brasil · 3 modelos · Magé/RJ</div>
+    <div class="sticky-text">🚚 Frete grátis Brasil · 3 modelos R$ 89–149 · Magé/RJ · 🔄 7 dias troca</div>
     <button class="btn small" type="button" data-open-checkout="129">FAZER ENCOMENDA</button>
   </div>
 </div>
@@ -765,7 +765,6 @@ linkCheckoutSelecionado.addEventListener("click", function(){
   const valor = PRECO_NUM[cod];
   const dadosCheckout = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: valor };
   const idCheckout = novoEventId("ic");
-  const idCompra = novoEventId("pu");
   const nomeCli = document.getElementById("nomeInput") ? document.getElementById("nomeInput").value.trim() : "";
   const whatsCli = document.getElementById("whatsappInput") ? document.getElementById("whatsappInput").value.trim() : "";
   const dadosUsuario = {};
@@ -773,13 +772,10 @@ linkCheckoutSelecionado.addEventListener("click", function(){
   if (whatsCli) { dadosUsuario.ph = whatsCli; }
   if (typeof fbq === "function") {
     fbq("track", "InitiateCheckout", dadosCheckout, { eventID: idCheckout });
-    fbq("track", "Purchase", dadosCheckout, { eventID: idCompra });
   }
   enviarCAPI("InitiateCheckout", idCheckout, dadosCheckout, dadosUsuario);
-  enviarCAPI("Purchase", idCompra, dadosCheckout, dadosUsuario);
   if (typeof gtag === "function") {
     gtag("event", "begin_checkout", { currency: "BRL", value: valor, items: [{ item_name: NOME_MODELO[cod], price: valor }] });
-    gtag("event", "purchase", { currency: "BRL", value: valor, items: [{ item_name: NOME_MODELO[cod], price: valor }] });
   }
 });
 
