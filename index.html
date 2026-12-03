@@ -73,8 +73,8 @@
   .trust-row span{display:inline-flex;align-items:center;gap:7px}
   .trust-row svg{flex:none}
   .hero-media{position:relative}
-  .hero-media .main-img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:1/1;object-fit:cover;width:100%}
-  .price-chip{position:absolute;left:16px;bottom:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:12px 16px;display:flex;align-items:center;gap:14px}
+  .hero-media .main-img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:1/1;object-fit:contain;background:var(--surface2);width:100%}
+  .price-chip{position:static;margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:12px 16px;display:flex;align-items:center;gap:14px}
   .price-chip .from{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
   .price-chip .val{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:700;line-height:1}
   .price-chip .free{font-size:13px;font-weight:700;color:var(--green);background:var(--green-soft);padding:5px 10px;border-radius:999px}
@@ -95,7 +95,7 @@
   .prod{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-sm);margin-bottom:28px}
   .prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
   .prod-media{padding:22px 22px 18px;background:var(--surface2)}
-  .prod-media .big{border-radius:16px;aspect-ratio:1/1;object-fit:cover;width:100%}
+  .prod-media .big{border-radius:16px;aspect-ratio:1/1;object-fit:contain;background:var(--surface);width:100%}
   .thumbs{display:flex;gap:8px;margin-top:10px}
   .thumbs button{flex:1;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:none;min-height:0}
   .thumbs button img{aspect-ratio:1/1;object-fit:cover;width:100%}
@@ -386,13 +386,13 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
       </div>
     </div>
     <div class="hero-media">
-      <img class="main-img" id="heroImg" src="01.jpg" alt="Caixa organizadora de joias em acrílico transparente com 3 camadas, cheia de anéis e brincos organizados" width="1024" height="1024" />
+      <img class="main-img" id="heroImg" src="06.jpg" alt="Caixa organizadora de joias em acrílico transparente com 3 camadas e gavetas abertas, cheia de anéis, colares e pulseiras" width="1024" height="1024" />
       <div class="price-chip">
         <div><div class="from">A partir de</div><div class="val">R$ 89,90</div></div>
         <span class="free">Frete grátis</span>
       </div>
       <div class="hero-thumbs" role="group" aria-label="Ver foto de cada modelo">
-        <div><button type="button" data-hero="01.jpg" data-alt="Caixa organizadora de joias em acrílico transparente com 3 camadas" aria-pressed="true"><img src="01.jpg" alt="" loading="lazy" /></button><div class="cap">Acrílico · R$ 129,90</div></div>
+        <div><button type="button" data-hero="06.jpg" data-alt="Caixa organizadora de joias em acrílico transparente com 3 camadas e gavetas abertas" aria-pressed="true"><img src="06.jpg" alt="" loading="lazy" /></button><div class="cap">Acrílico · R$ 129,90</div></div>
         <div><button type="button" data-hero="02.jpg" data-alt="Caixa organizadora de joias em couro preto aberta, com colares pendurados na tampa" aria-pressed="false"><img src="02.jpg" alt="" loading="lazy" /></button><div class="cap">Couro · R$ 149,90</div></div>
         <div><button type="button" data-hero="03.jpg" data-alt="Porta joias portátil para viagem em várias cores, aberto com brincos e anéis" aria-pressed="false"><img src="03.jpg" alt="" loading="lazy" /></button><div class="cap">Portátil · R$ 89,90</div></div>
       </div>
@@ -440,13 +440,12 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
     <article class="prod" data-product-card="acrilico">
       <div class="prod-grid">
         <div class="prod-media">
-          <img class="big" src="01.jpg" alt="Porta joia em acrílico transparente com 3 camadas" width="1024" height="1024" />
+          <img class="big" src="06.jpg" alt="Porta joia em acrílico transparente com 3 camadas e gavetas abertas" width="1024" height="1024" />
           <div class="thumbs">
-            <button type="button" aria-pressed="true"><img src="01.jpg" alt="Vista principal do porta joias acrílico" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="04.jpg" alt="Detalhe do porta joias acrílico" loading="lazy" /></button>
+            <button type="button" aria-pressed="true"><img src="06.jpg" alt="Vista principal do porta joias acrílico com gavetas abertas" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="07.jpg" alt="Organizador acrílico com medidas e gavetas abertas" loading="lazy" /></button>
             <button type="button" aria-pressed="false"><img src="05.jpg" alt="Divisórias do organizador em acrílico" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="06.jpg" alt="Vista interna das camadas do organizador" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="07.jpg" alt="Organizador acrílico pronto para uso" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="01.jpg" alt="Porta joias acrílico na mão, com anéis e brincos" loading="lazy" /></button>
           </div>
         </div>
         <div class="prod-body">
@@ -473,12 +472,12 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
     <article class="prod" data-product-card="couro">
       <div class="prod-grid">
         <div class="prod-media">
-          <img class="big" src="02.jpg" alt="Caixa organizadora de joias em couro com duas camadas, aberta" width="762" height="762" />
+          <img class="big" src="10.jpg" alt="Caixa organizadora de joias em couro com duas camadas, aberta" width="750" height="750" />
           <div class="thumbs">
-            <button type="button" aria-pressed="true"><img src="02.jpg" alt="Vista principal da caixa de couro" loading="lazy" /></button>
+            <button type="button" aria-pressed="true"><img src="10.jpg" alt="Vista principal da caixa de couro" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="02.jpg" alt="Caixa de couro aberta com colares na tampa" loading="lazy" /></button>
             <button type="button" aria-pressed="false"><img src="08.jpg" alt="Caixa de couro aberta" loading="lazy" /></button>
             <button type="button" aria-pressed="false"><img src="09.jpg" alt="Compartimentos internos da caixa de couro" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="10.jpg" alt="Fecho da caixa de couro" loading="lazy" /></button>
             <button type="button" aria-pressed="false"><img src="11.jpg" alt="Caixa organizadora de couro fechada" loading="lazy" /></button>
           </div>
         </div>
@@ -512,13 +511,13 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
     <article class="prod" data-product-card="portatil">
       <div class="prod-grid">
         <div class="prod-media">
-          <img class="big" src="03.jpg" alt="Porta joias portátil grande para viagem, em várias cores" width="800" height="800" />
+          <img class="big" src="14.jpg" alt="Porta joias portátil aberto para viagem, com anéis e colares" width="1024" height="1024" />
           <div class="thumbs">
-            <button type="button" aria-pressed="true"><img src="03.jpg" alt="Vista principal do estojo portátil" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="12.jpg" alt="Estojo portátil aberto" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="13.jpg" alt="Compartimentos do estojo de viagem" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="14.jpg" alt="Porta joias portátil fechado" loading="lazy" /></button>
-            <button type="button" aria-pressed="false"><img src="15.jpg" alt="Estojo para brincos, anéis e pulseiras" loading="lazy" /></button>
+            <button type="button" aria-pressed="true"><img src="14.jpg" alt="Vista principal do estojo portátil aberto" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="15.jpg" alt="Estojo portátil aberto com brincos e anéis" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="03.jpg" alt="Estojos portáteis em várias cores" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="12.jpg" alt="Estojo portátil fechado" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="13.jpg" alt="Estojo portátil fechado em outra cor" loading="lazy" /></button>
           </div>
         </div>
         <div class="prod-body">
