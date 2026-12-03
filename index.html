@@ -1116,6 +1116,13 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
   function saveWaLead(modelKey){
     var cod = CODE_BY_MODEL[modelKey];
     var p = PRODUCTS[modelKey];
+    /* Não salvar linha vazia na planilha: sem nome nem WhatsApp preenchidos
+       no site, o contato real chega pelo próprio WhatsApp da cliente quando
+       ela envia a mensagem. Só registra quando há ao menos um dado para
+       o vendedor retornar. */
+    var nomeWa = document.getElementById("fName").value.trim();
+    var zapWa = zap.value.trim();
+    if (!nomeWa && !zapWa) { return; }
     var dadosPedido = {
       modelo: NOME_MODELO[cod],
       cor: waColorFor(modelKey),
@@ -1125,8 +1132,8 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
       frete: "Frete grátis para todo o Brasil",
       origem: "whatsapp",
       origem_envio: "Magé/RJ",
-      nome: document.getElementById("fName").value.trim(),
-      whatsapp: zap.value.trim(),
+      nome: nomeWa,
+      whatsapp: zapWa,
       cep: cep.value.trim(),
       numero: "",
       endereco: "A combinar no WhatsApp",
