@@ -180,6 +180,15 @@
 
   /* trust / guarantee */
   .guarantees{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  /* reviews */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .review{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .review .stars{color:var(--accent);font-weight:800;letter-spacing:2px}
+  .review p{margin:10px 0 14px;font-size:15.5px;line-height:1.55}
+  .review .who{font-size:13.5px;color:var(--muted)}
+  .rating-big{display:flex;align-items:baseline;gap:10px;margin:6px 0 18px}
+  .rating-big b{font-size:34px;color:var(--accent)}
+  .rating-big span{color:var(--muted);font-size:15px}
   .guar{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
   .guar .ic{width:46px;height:46px;border-radius:13px;background:var(--green-soft);display:grid;place-items:center;margin-bottom:13px}
   .guar h3{font-size:22px;margin-bottom:7px}
@@ -383,6 +392,7 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
         <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Frete grátis p/ todo o Brasil</span>
         <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Pix ou cartão no Mercado Pago</span>
         <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Troca por defeito em 7 dias</span>
+        <span><b style="color:var(--accent)">★ 4,8</b>&nbsp;· 2,6 mil avaliações do mesmo modelo na Shopee · 5 mil+ vendidos</span>
       </div>
     </div>
     <div class="hero-media">
@@ -565,6 +575,27 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
   </div>
 </section>
 
+<!-- AVALIAÇÕES -->
+<section class="sec" id="avaliacoes" style="padding-top:6px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Prova social</span>
+      <h2>Quem já comprou, achou tudo na hora</h2>
+      <p>O modelo de acrílico 3 camadas é o mesmo que você vê aqui — e lá fora ele já foi testado por milhares de clientes.</p>
+    </div>
+    <div class="rating-big"><b>★ 4,8</b><span>de 5 · 2,6 mil avaliações · 5 mil+ vendidos no anúncio do fornecedor na Shopee</span></div>
+    <div class="reviews">
+      <article class="review"><div class="stars">★★★★★</div><p>“Gostei do tamanho, das divisões e aparência. Tb achei prático para abrir e fechar. Chegou rapido e bem embalado!”</p><div class="who">Joseane O. · Shopee · 5 estrelas</div></article>
+      <article class="review"><div class="stars">★★★★★</div><p>“Chegou muito rápido, amei. Coube todas as minhas bijus.”</p><div class="who">Carlinha A. · Shopee · 5 estrelas</div></article>
+      <article class="review"><div class="stars">★★★★★</div><p>“Lindo, com espaço bom, bem feito, estou apaixonada.”</p><div class="who">Monique S. · Shopee · 5 estrelas</div></article>
+      <article class="review"><div class="stars">★★★★★</div><p>“Achei bem bonitinha e bem feita. Super vale a pena pelo preço.”</p><div class="who">Rafaela D. · Shopee · 5 estrelas</div></article>
+      <article class="review"><div class="stars">★★★★★</div><p>“Ficou muito funcional de achar as coisas, além de ser bonito.”</p><div class="who">Cliente Shopee · 5 estrelas</div></article>
+      <article class="review"><div class="stars">★★★★★</div><p>“Essa é a segunda que compro, talvez ainda precise comprar a terceira.”</p><div class="who">Cliente Shopee · 5 estrelas</div></article>
+    </div>
+    <p style="margin-top:16px;color:var(--muted);font-size:13.5px;line-height:1.5">As avaliações acima são do mesmo modelo de acrílico 3 camadas no anúncio do nosso fornecedor na Shopee. A sua compra aqui é direta com a Caixas de Joias: atendimento no WhatsApp, pagamento no Mercado Pago e envio de Magé/RJ com embalagem reforçada.</p>
+  </div>
+</section>
+
 <!-- PEDIDO -->
 <section class="sec builder-sec" id="pedido">
   <div class="wrap">
@@ -658,6 +689,11 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
         <p>Você paga no checkout do Mercado Pago, com Pix ou cartão — seus dados de pagamento não passam pela loja e a confirmação libera o envio.</p>
       </article>
       <article class="guar">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v8a2 2 0 0 1-1 1.73l-6 3.5a2 2 0 0 1-2 0l-6-3.5A2 2 0 0 1 5 16V8a2 2 0 0 1 1-1.73l6-3.5a2 2 0 0 1 2 0l6 3.5A2 2 0 0 1 21 8Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg></div>
+        <h3>Embalagem reforçada e cor conferida</h3>
+        <p>Enviamos com proteção reforçada e etiqueta de frágil, e conferimos a cor escolhida antes de despachar — para chegar inteira e na cor certa.</p>
+      </article>
+      <article class="guar">
         <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11v9H3zM14 11h4l3 3v3h-7z"/><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></div>
         <h3>Frete grátis, sem surpresa</h3>
         <p>O preço que você vê é o preço final do produto: frete grátis para todo o Brasil, em qualquer modelo. Envio direto de Magé/RJ; o prazo varia conforme o CEP.</p>
@@ -687,6 +723,8 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
       <details><summary>Qual é o prazo de entrega?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">O pedido é despachado de Magé/RJ após a confirmação do pagamento. O prazo até a sua casa depende do CEP de destino e é exibido na etapa de pagamento.</p></details>
       <details><summary>E se o produto chegar com defeito?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Você tem até 7 dias após o recebimento para solicitar a troca por defeito. E, por ser compra online, o CDC também garante 7 dias para arrependimento, contados do recebimento.</p></details>
       <details><summary>Qual modelo é o certo para mim?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Acrílico 3 camadas para ver tudo sem abrir e guardar a coleção maior; couro 2 camadas para um visual elegante na penteadeira (e para presente); portátil para viagem, mala e bolsa.</p></details>
+      <details><summary>Serve como presente?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Sim — é um dos usos mais comuns. É presente para mãe, namorada, esposa, filha ou amiga, em aniversário, Dia das Mães e Natal. Se for presente, avise no WhatsApp na hora de fechar o pedido.</p></details>
+      <details><summary>De onde são as avaliações da página?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">São avaliações do mesmo modelo de acrílico 3 camadas no anúncio do nosso fornecedor na Shopee, onde ele tem nota 4,8 com 2,6 mil avaliações. A compra aqui é direta com a Caixas de Joias, com atendimento no WhatsApp e envio de Magé/RJ.</p></details>
       <details><summary>O porta joias de acrílico é grande?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Mede 24 × 13 × 10 cm e comporta anéis, brincos, colares e pulseiras nas 3 camadas. Confira as medidas na sua penteadeira antes de fechar — se faltar espaço, duas unidades empilham.</p></details>
       <details><summary>O acrílico é resistente?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">É acrílico transparente com interior aveludado. Ele organiza e protege do atrito do dia a dia, mas evite quedas e impactos fortes para não riscar nem trincar.</p></details>
     </div>
