@@ -2,24 +2,252 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="referrer" content="no-referrer" />
-<title>Caixa Organizadora de Joias | 3 Modelos: Acrílico, Couro e Portátil</title>
-<meta name="description" content="3 caixas organizadoras de joias: acrílico 3 camadas, couro 2 camadas e porta joias portátil. Frete grátis para todo o Brasil, envio direto de Magé/RJ e troca em 7 dias por defeito." />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Cg fill='none' stroke='%23a67c52' stroke-width='3' stroke-linejoin='round'%3E%3Cpolygon points='32,12 52,22 32,32 12,22'/%3E%3Cpolyline points='12,22 12,34 32,44 52,34 52,22'/%3E%3Cpolyline points='12,34 12,46 32,56 52,46 52,34'/%3E%3Ccircle cx='32' cy='22' r='3' fill='%23b76e79' stroke='none'/%3E%3C/g%3E%3C/svg%3E" />
+<title>Caixas de Joias — Organize sem embolar | Frete grátis</title>
+<meta name="description" content="3 modelos de caixa organizadora de joias: acrílico 3 camadas, couro 2 camadas e portátil para viagem. Frete grátis para todo o Brasil, envio de Magé/RJ e pagamento seguro no Mercado Pago." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#fdf9f4; --bg2:#f7ede3; --surface:#ffffff; --surface2:#fbf3ea;
+    --ink:#2c1e16; --ink2:#5d4a3d; --muted:#8a7462;
+    --line:#ead9c8; --line2:#dfc9ae;
+    --accent:#8c3a4b; --accent-ink:#ffffff; --accent-soft:#f9e8ea;
+    --gold:#b07d2b; --gold-soft:#f7ecd4;
+    --green:#2e6b45; --green-soft:#e4f0e7;
+    --radius:18px; --radius-sm:12px;
+    --shadow:0 18px 40px -18px rgba(90,50,20,.28);
+    --shadow-sm:0 8px 22px -10px rgba(90,50,20,.22);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1a120e; --bg2:#221812; --surface:#2a1d16; --surface2:#33241a;
+      --ink:#f6e9dc; --ink2:#d9c3b0; --muted:#b39a85;
+      --line:#4a3527; --line2:#5d4433;
+      --accent:#e08a9a; --accent-ink:#2a1218; --accent-soft:#40222a;
+      --gold:#dfae5e; --gold-soft:#3d2f18;
+      --green:#8fd0a5; --green-soft:#1e3325;
+      --shadow:0 18px 40px -18px rgba(0,0,0,.6);
+      --shadow-sm:0 8px 22px -10px rgba(0,0,0,.55);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.08;margin:0;font-weight:700}
+  h2{font-size:clamp(30px,4.6vw,44px);letter-spacing:-.01em}
+  h3{font-size:24px}
+  p{margin:0}
+  .sec{padding:64px 0}
+  .sec-head{max-width:680px;margin-bottom:34px}
+  .sec-head p{color:var(--ink2);margin-top:10px;font-size:17px}
+  .tag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:14px}
+
+  /* top strip */
+  .strip{background:var(--ink);color:var(--bg);text-align:center;font-size:13.5px;font-weight:600;padding:9px 16px;letter-spacing:.01em}
+  .strip b{color:var(--gold)}
+  @media (prefers-color-scheme: dark){ .strip{background:#0f0a08;color:#f6e9dc} }
+
+  /* hero */
+  .hero{padding:52px 0 60px;background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(40px,6vw,62px);letter-spacing:-.015em}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero .sub{margin-top:18px;font-size:18.5px;color:var(--ink2);max-width:520px}
+  .hero .sub strong{color:var(--ink)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;text-decoration:none;font-family:inherit;font-weight:700;font-size:16.5px;padding:15px 26px;border-radius:999px;min-height:52px;transition:transform .15s ease, box-shadow .15s ease}
+  .btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 14px 26px -12px rgba(140,58,75,.65)}
+  .btn-primary:hover{transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line2)}
+  .btn-ghost:hover{border-color:var(--ink2)}
+  .trust-row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;font-size:14.5px;color:var(--ink2)}
+  .trust-row span{display:inline-flex;align-items:center;gap:7px}
+  .trust-row svg{flex:none}
+  .hero-media{position:relative}
+  .hero-media .main-img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:1/1;object-fit:cover;width:100%}
+  .price-chip{position:absolute;left:16px;bottom:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:12px 16px;display:flex;align-items:center;gap:14px}
+  .price-chip .from{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .price-chip .val{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:700;line-height:1}
+  .price-chip .free{font-size:13px;font-weight:700;color:var(--green);background:var(--green-soft);padding:5px 10px;border-radius:999px}
+  .hero-thumbs{display:flex;gap:10px;margin-top:12px}
+  .hero-thumbs button{flex:1;padding:0;border:2px solid transparent;border-radius:14px;overflow:hidden;cursor:pointer;background:none;min-height:0}
+  .hero-thumbs button img{aspect-ratio:1/1;object-fit:cover;width:100%}
+  .hero-thumbs button[aria-pressed="true"]{border-color:var(--accent)}
+  .hero-thumbs .cap{font-size:12px;font-weight:600;color:var(--ink2);text-align:center;padding:5px 2px 2px}
+
+  /* pains */
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .pain{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .pain .ic{width:46px;height:46px;border-radius:13px;background:var(--accent-soft);display:grid;place-items:center;margin-bottom:14px}
+  .pain h3{font-size:22px;margin-bottom:8px}
+  .pain p{color:var(--ink2);font-size:15.5px}
+
+  /* products */
+  .prod{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-sm);margin-bottom:28px}
+  .prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .prod-media{padding:22px 22px 18px;background:var(--surface2)}
+  .prod-media .big{border-radius:16px;aspect-ratio:1/1;object-fit:cover;width:100%}
+  .thumbs{display:flex;gap:8px;margin-top:10px}
+  .thumbs button{flex:1;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:none;min-height:0}
+  .thumbs button img{aspect-ratio:1/1;object-fit:cover;width:100%}
+  .thumbs button[aria-pressed="true"]{border-color:var(--accent)}
+  .prod-body{padding:30px 30px 30px 8px;display:flex;flex-direction:column}
+  .prod-badge{align-self:flex-start;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);background:var(--gold-soft);padding:5px 11px;border-radius:999px;margin-bottom:12px}
+  .prod-body h3{font-size:32px}
+  .prod-for{color:var(--ink2);margin-top:6px;font-size:16px}
+  .specs{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+  .specs li{display:flex;gap:10px;font-size:15.5px;color:var(--ink2)}
+  .specs li b{color:var(--ink)}
+  .specs svg{flex:none;margin-top:3px}
+  .colors{display:flex;align-items:center;gap:8px;margin-top:18px;flex-wrap:wrap}
+  .colors .lbl{font-size:13.5px;font-weight:700;color:var(--ink2);margin-right:2px}
+  .dot{width:26px;height:26px;min-height:26px;border-radius:50%;border:2px solid var(--line2);padding:0;cursor:pointer}
+  .dot[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+  .color-name{font-size:13.5px;color:var(--muted)}
+  .prod-foot{margin-top:auto;padding-top:24px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .price .val{font-family:"Cormorant Garamond",serif;font-size:40px;font-weight:700;line-height:.95}
+  .price .note{font-size:13.5px;color:var(--green);font-weight:700;margin-top:4px}
+  .price .note2{font-size:13px;color:var(--muted)}
+
+  /* compare */
+  .cmp-table{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .cmp-table th,.cmp-table td{padding:15px 18px;text-align:left;font-size:15.5px;border-bottom:1px solid var(--line);vertical-align:top}
+  .cmp-table thead th{font-family:"Cormorant Garamond",serif;font-size:20px;background:var(--surface2)}
+  .cmp-table tbody tr:last-child td{border-bottom:0}
+  .cmp-table td:first-child{font-weight:700;white-space:nowrap}
+  .cmp-table .p{font-weight:700;color:var(--accent)}
+  .cmp-cards{display:none}
+  .cmp-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:14px}
+  .cmp-card h3{font-size:22px;margin-bottom:10px}
+  .cmp-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:15px}
+  .cmp-card dt{font-weight:700}
+  .cmp-card dd{margin:0;color:var(--ink2)}
+
+  /* builder */
+  .builder-sec{background:var(--bg2)}
+  .builder{display:grid;grid-template-columns:1.5fr .9fr;gap:26px;align-items:start}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin-bottom:18px}
+  .step-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .step-num{width:34px;height:34px;flex:none;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:16px}
+  .step-head h3{font-size:24px}
+  .model-opts{display:grid;gap:10px}
+  .model-opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--surface2);border:2px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;font-family:inherit;color:var(--ink)}
+  .model-opt img{width:62px;height:62px;border-radius:10px;object-fit:cover;flex:none}
+  .model-opt .nm{font-weight:700;font-size:16px}
+  .model-opt .ds{font-size:13.5px;color:var(--ink2)}
+  .model-opt .pr{margin-left:auto;font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:700;white-space:nowrap}
+  .model-opt[aria-checked="true"]{border-color:var(--accent);background:var(--accent-soft)}
+  .field-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field.full{grid-column:1/-1}
+  .field label{font-size:13.5px;font-weight:700;color:var(--ink2)}
+  .field input,.field select{font-family:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line2);border-radius:10px;padding:11px 13px;min-height:48px;width:100%}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field .err{font-size:13px;color:var(--accent);font-weight:600;display:none}
+  .field.invalid input{border-color:var(--accent)}
+  .field.invalid .err{display:block}
+  .qty-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .qty{display:inline-flex;align-items:center;border:1.5px solid var(--line2);border-radius:999px;overflow:hidden}
+  .qty button{width:46px;height:46px;min-height:46px;border:0;background:var(--surface2);font-size:20px;cursor:pointer;color:var(--ink);font-family:inherit}
+  .qty output{min-width:44px;text-align:center;font-weight:700;font-size:17px}
+  .kit-hint{font-size:14px;color:var(--ink2);background:var(--gold-soft);border-radius:10px;padding:10px 13px}
+  .kit-hint b{color:var(--ink)}
+  .summary{position:sticky;top:18px;background:var(--ink);color:var(--bg);border-radius:var(--radius);padding:26px}
+  @media (prefers-color-scheme: dark){ .summary{background:#0f0a08;color:#f6e9dc} }
+  .summary h3{font-size:25px;margin-bottom:16px}
+  .sum-line{display:flex;justify-content:space-between;gap:14px;font-size:15px;padding:7px 0;border-bottom:1px dashed rgba(160,130,100,.4)}
+  .sum-line span:first-child{opacity:.75}
+  .sum-line span:last-child{font-weight:600;text-align:right}
+  .sum-total{display:flex;justify-content:space-between;align-items:baseline;padding-top:16px}
+  .sum-total .t{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+  .sum-total .v{font-family:"Cormorant Garamond",serif;font-size:38px;font-weight:700}
+  .summary .free{color:var(--green);font-weight:700;font-size:14.5px;margin-top:2px;text-align:right}
+  @media (prefers-color-scheme: dark){ .summary .free{color:#8fd0a5} }
+  .summary .btn{width:100%;margin-top:20px}
+  .summary .micro{font-size:13px;opacity:.75;margin-top:12px;text-align:center;line-height:1.45}
+  .copy-btn{width:100%;margin-top:10px;background:transparent;border:1.5px solid rgba(160,130,100,.55);color:inherit;font-family:inherit;font-weight:600;font-size:14.5px;border-radius:999px;padding:11px;cursor:pointer;min-height:46px}
+  .form-ok{display:none;margin-top:14px;background:var(--green-soft);color:var(--green);border-radius:12px;padding:13px 15px;font-size:14.5px;font-weight:600}
+  .form-ok.show{display:block}
+
+  /* trust / guarantee */
+  .guarantees{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .guar{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .guar .ic{width:46px;height:46px;border-radius:13px;background:var(--green-soft);display:grid;place-items:center;margin-bottom:13px}
+  .guar h3{font-size:22px;margin-bottom:7px}
+  .guar p{color:var(--ink2);font-size:15.5px}
+  .fit{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-top:18px}
+  .fit h3{font-size:24px;margin-bottom:14px}
+  .fit ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+  .fit li{display:flex;gap:10px;font-size:15.5px;color:var(--ink2)}
+  .fit li svg{flex:none;margin-top:3px}
+
+  /* faq */
+  .faq{max-width:780px}
+  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+  summary{cursor:pointer;font-weight:700;font-size:16.5px;padding:17px 20px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px}
+  summary::-webkit-details-marker{display:none}
+  summary .chev{flex:none;transition:transform .2s}
+  details[open ] summary .chev{transform:rotate(180deg)}
+  details .ans{padding:0 20px 18px;color:var(--ink2);font-size:15.5px}
+
+  /* final cta */
+  .final{background:var(--ink);color:var(--bg);border-radius:26px;padding:52px 34px;text-align:center}
+  @media (prefers-color-scheme: dark){ .final{background:#0f0a08;color:#f6e9dc} }
+  .final h2{font-size:clamp(30px,4.6vw,46px);max-width:640px;margin:0 auto}
+  .final p{opacity:.8;margin:14px auto 26px;max-width:520px}
+  footer{padding:34px 0 110px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between}
+
+  /* sticky bar */
+  .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -10px 30px -14px rgba(60,30,10,.3);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none}
+  .stickybar .in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px}
+  .stickybar .who{flex:1;min-width:0}
+  .stickybar .who .n{font-weight:700;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stickybar .who .p{font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:700;line-height:1}
+  .stickybar .who .p small{font-family:"DM Sans",sans-serif;font-size:12px;color:var(--green);font-weight:700}
+  .stickybar .btn{padding:13px 22px;min-height:48px}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .pains{grid-template-columns:1fr}
+    .prod-grid{grid-template-columns:1fr}
+    .prod-body{padding:6px 24px 28px}
+    .builder{grid-template-columns:1fr}
+    .summary{position:static}
+    .guarantees{grid-template-columns:1fr}
+    .fit ul{grid-template-columns:1fr}
+    .cmp-table{display:none}
+    .cmp-cards{display:block}
+    .stickybar{display:block}
+    .sec{padding:48px 0}
+    footer{padding-bottom:120px}
+  }
+  .btn-whatsapp{background:#25d366;color:#fff;box-shadow:0 14px 26px -12px rgba(37,211,102,.55)}
+  .btn-whatsapp:hover{transform:translateY(-1px);filter:brightness(1.05)}
+  .stickybar .btn-whatsapp{padding:13px 16px;min-height:48px}
+  @media (max-width:560px){ .stickybar .in{gap:8px} .stickybar .btn{padding:11px 13px;font-size:14px} .stickybar .who .n{display:none} }
+</style>
 <meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://caixasjoias.com.br/" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Caixa Organizadora de Joias | 3 Modelos" />
-<meta property="og:description" content="Frete grátis para todo o Brasil. Acrílico 3 camadas, couro 2 camadas e porta joias portátil. Envio direto de Magé/RJ." />
+<meta property="og:title" content="Caixas de Joias — Organize sem embolar" />
+<meta property="og:description" content="3 modelos de caixa organizadora de joias: acrílico 3 camadas, couro 2 camadas e portátil para viagem. Frete grátis para todo o Brasil, envio de Magé/RJ e pagamento seguro no Mercado Pago." />
 <meta property="og:image" content="https://caixasjoias.com.br/01.jpg" />
 <meta property="og:url" content="https://caixasjoias.com.br/" />
 <meta property="og:locale" content="pt_BR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Caixa Organizadora de Joias | 3 Modelos" />
-<meta name="twitter:description" content="Frete grátis para todo o Brasil. Organize brincos, anéis e colares com 3 modelos. Envio direto de Magé/RJ." />
+<meta name="twitter:title" content="Caixas de Joias — Organize sem embolar" />
+<meta name="twitter:description" content="3 modelos de caixa organizadora de joias: acrílico 3 camadas, couro 2 camadas e portátil para viagem. Frete grátis para todo o Brasil." />
 <meta name="twitter:image" content="https://caixasjoias.com.br/01.jpg" />
-<link rel="preload" as="image" href="01.jpg" fetchpriority="high" />
-<link rel="canonical" href="https://caixasjoias.com.br/" />
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Cg fill='none' stroke='%23a67c52' stroke-width='3' stroke-linejoin='round'%3E%3Cpolygon points='32,12 52,22 32,32 12,22'/%3E%3Cpolyline points='12,22 12,34 32,44 52,34 52,22'/%3E%3Cpolyline points='12,34 12,46 32,56 52,46 52,34'/%3E%3Ccircle cx='32' cy='22' r='3' fill='%23b76e79' stroke='none'/%3E%3C/g%3E%3C/svg%3E" />
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJ50VG0358"></script>
@@ -123,9 +351,9 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Vocês enviam para todo o Brasil?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Frete grátis para todo o Brasil, com envio direto de Magé/RJ para o endereço informado nos dados de entrega." } },
-        { "@type": "Question", "name": "Como faço para encomendar?", "acceptedAnswer": { "@type": "Answer", "text": "Primeiro preencha os dados de entrega. Depois escolha o modelo e pague no checkout seguro do Mercado Pago com frete grátis para todo o Brasil." } },
+        { "@type": "Question", "name": "Como faço para comprar?", "acceptedAnswer": { "@type": "Answer", "text": "Escolha o modelo e a cor nesta página, informe os dados de entrega e finalize o pagamento no checkout seguro do Mercado Pago com frete grátis para todo o Brasil." } },
         { "@type": "Question", "name": "Qual o prazo de envio?", "acceptedAnswer": { "@type": "Answer", "text": "O pedido tem frete grátis para todo o Brasil e é enviado de Magé/RJ depois da confirmação. O prazo de entrega depende do CEP de destino." } },
-        { "@type": "Question", "name": "E se o produto chegar com defeito?", "acceptedAnswer": { "@type": "Answer", "text": "Você tem 7 dias para solicitar a troca por defeito." } },
+        { "@type": "Question", "name": "E se o produto chegar com defeito?", "acceptedAnswer": { "@type": "Answer", "text": "Você tem 7 dias para solicitar a troca por defeito. Por ser compra online, o Código de Defesa do Consumidor também garante 7 dias para arrependimento, contados do recebimento." } },
         { "@type": "Question", "name": "Como escolho o modelo certo?", "acceptedAnswer": { "@type": "Answer", "text": "Acrílico 3 camadas para ver tudo sem abrir, couro 2 camadas para um visual mais elegante e porta joias portátil para viagem." } },
         { "@type": "Question", "name": "O porta joias acrílico é grande?", "acceptedAnswer": { "@type": "Answer", "text": "Mede 24 x 13 x 10 cm. Confira as medidas antes de escolher. Cabe anéis, brincos, colares e pulseiras." } },
         { "@type": "Question", "name": "O acrílico é resistente?", "acceptedAnswer": { "@type": "Answer", "text": "É acrílico transparente. Evite quedas e impactos fortes para não riscar nem trincar." } }
@@ -135,705 +363,821 @@ src="https://www.facebook.com/tr?id=970208852627614&ev=PageView&noscript=1"
 }
 </script>
 
-<style>
-:root{
-  --bg:#fbf8f5;--ink:#2c2420;--muted:#6f625b;--card:#ffffff;--line:#eadfd6;
-  --accent:#a67c52;--accent2:#b76e79;--dark:#3a2e28;--ok:#2f7d5d;--shadow:0 12px 36px rgba(58,46,40,.09);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:88px}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-button.btn{font-family:inherit;border:0;cursor:pointer}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-.topbar{background:var(--dark);color:#fff;padding:10px 0;font-size:.86rem;text-align:center}
-.topbar strong{color:#f3cfa8}
-header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30;backdrop-filter:blur(8px)}
-.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
-.brand{font-family:Georgia,serif;font-size:1.12rem;font-weight:700;letter-spacing:.2px}
-.brand span{color:var(--accent)}
-.nav-cta{padding:10px 18px;border-radius:999px;background:var(--dark);color:#fff;font-size:.9rem;font-weight:700;white-space:nowrap;border:0;cursor:pointer}
-.hero{padding:64px 0 42px;background:linear-gradient(160deg,#fff 0%,#fbf3ec 100%);border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hero-grid > *{min-width:0}
-.badges-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-.badge{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.78rem;font-weight:700;color:var(--accent2)}
-.badge.free-ship{background:#f3faf6;border-color:#bfe3d0;color:var(--ok)}
-h1{font-family:Georgia,serif;font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.12;letter-spacing:-.02em;margin-bottom:20px;color:var(--dark);overflow-wrap:break-word}
-.gancho{font-size:1.18rem;font-weight:700;margin-bottom:14px}
-.lead{color:var(--muted);font-size:1.03rem;margin-bottom:24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent2);color:#fff;padding:15px 26px;border-radius:999px;font-weight:800;box-shadow:var(--shadow);transition:transform .18s,filter .18s}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
-.btn.secondary{background:#fff;color:var(--dark);border:1px solid var(--line);box-shadow:none}
-.btn.small{padding:10px 18px;font-size:.9rem;white-space:nowrap}
-.btn.ok-btn{background:var(--ok)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 18px}
-.hero-figure{position:relative}
-.hero-figure img{border-radius:24px;box-shadow:var(--shadow);width:100%;aspect-ratio:1;object-fit:cover}
-.hero-caption{margin-top:10px;text-align:center;font-size:.84rem;color:var(--muted)}
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:26px 0;border-bottom:1px solid var(--line)}
-.trust div{text-align:center}
-.trust b{display:block;font-family:Georgia,serif;font-size:1.35rem;color:var(--dark)}
-.trust span{font-size:.8rem;color:var(--muted)}
-section{padding:64px 0}
-.section-title{font-family:Georgia,serif;font-size:clamp(1.7rem,3.2vw,2.4rem);line-height:1.2;margin-bottom:12px;color:var(--dark)}
-.section-sub{color:var(--muted);max-width:720px;margin-bottom:32px}
-.problem{background:#fff}
-.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.problem-card{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--bg)}
-.problem-card h3{font-size:1.05rem;margin-bottom:8px;color:var(--accent2)}
-.problem-card p{color:var(--muted);font-size:.95rem}
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.card img.main{width:100%;aspect-ratio:1;object-fit:cover;background:#f4eee8}
-.thumbs{display:flex;gap:6px;padding:10px 14px 0}
-.thumbs img{width:46px;height:46px;object-fit:cover;border-radius:8px;border:1px solid var(--line);cursor:pointer;opacity:.72;transition:opacity .15s,border-color .15s}
-.thumbs img:hover,.thumbs img.ativa{opacity:1;border-color:var(--accent2)}
-.card-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
-.card h3{font-family:Georgia,serif;font-size:1.18rem;color:var(--dark)}
-.rating{font-size:.84rem;color:var(--ok);font-weight:700}
-.features{list-style:none;font-size:.92rem;color:var(--muted)}
-.features li{padding-left:18px;position:relative;margin-bottom:4px}
-.features li:before{content:"V";position:absolute;left:0;color:var(--ok);font-weight:800}
-.price{font-family:Georgia,serif;font-size:1.7rem;color:var(--dark)}
-.card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
-.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:var(--shadow)}
-table{border-collapse:collapse;width:100%;min-width:680px;font-size:.93rem}
-th,td{padding:15px 16px;text-align:left;border-bottom:1px solid var(--line)}
-th{background:#f7efe7;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:var(--dark)}
-tr:last-child td{border-bottom:none}
-.how{background:linear-gradient(160deg,#fff,#f7efe7);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.how-box{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;text-align:center}
-.how-box p{color:var(--muted);margin-bottom:18px}
-details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 18px}
-summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";float:right;color:var(--accent2);font-size:1.2rem}
-details[open] summary:after{content:"-"}
-details p{color:var(--muted);padding:0 0 16px;font-size:.94rem}
-.power{text-align:center;background:var(--dark);color:#fff;border-radius:24px;padding:48px 28px}
-.power h3{font-family:Georgia,serif;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.25;margin-bottom:12px}
-.power p{color:#e8dcd2;margin-bottom:22px}
-.power .btn{background:var(--accent2)}
-footer{background:#fff;border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.85rem;text-align:center}
-footer a{color:var(--accent2);text-decoration:underline}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.06);z-index:40;padding:10px 0}
-.sticky-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1120px;margin:0 auto;padding:0 22px}
-.sticky-text{font-size:.88rem;font-weight:700}
-.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px}
-.modal.aberto{display:flex}
-.modal-overlay{position:absolute;inset:0;background:rgba(30,22,18,.62);backdrop-filter:blur(3px)}
-.modal-box{position:relative;background:#fff;border-radius:22px;max-width:540px;width:100%;max-height:92vh;overflow-y:auto;padding:28px;box-shadow:0 24px 70px rgba(0,0,0,.28)}
-.modal-box h3{font-family:Georgia,serif;font-size:1.45rem;color:var(--dark);margin-bottom:6px;padding-right:32px}
-.modal-sub{color:var(--muted);font-size:.9rem;margin-bottom:16px}
-.modal-close{position:absolute;top:14px;right:16px;background:none;border:0;font-size:1.7rem;line-height:1;color:var(--muted);cursor:pointer}
-.step-tag{display:inline-block;background:#f7efe7;color:var(--dark);font-size:.76rem;font-weight:800;padding:4px 10px;border-radius:999px;margin-bottom:10px}
-.field{margin-bottom:12px}
-.field label{display:block;font-size:.84rem;font-weight:700;color:var(--dark);margin-bottom:4px}
-.field input,.field select{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:.92rem;color:var(--ink);background:#fff}
-.field input:focus,.field select:focus{outline:none;border-color:var(--accent2)}
-.field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.resumo-pedido{background:#fbf8f5;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:14px;font-size:.88rem}
-.resumo-pedido b{color:var(--dark)}
-.checkout-box{display:none;border-top:1px solid var(--line);padding-top:16px;margin-top:14px}
-.checkout-box.visivel{display:block}
-.modal-option{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;font-weight:700;color:var(--dark);width:100%;background:#fff;cursor:pointer;text-align:left}
-.modal-option:hover{border-color:var(--accent2);background:#fffaf6}
-.modal-option b{color:var(--accent2);white-space:nowrap}
-.modal-nota{font-size:.8rem;color:var(--muted);text-align:center;margin-top:12px}
-.msg-erro{color:#b42318;font-size:.82rem;font-weight:700;margin-top:6px;display:none}
-.msg-ok{background:#f3faf6;border:1px solid #bfe3d0;color:var(--ok);padding:10px 12px;border-radius:12px;font-size:.85rem;font-weight:700;margin-bottom:12px;display:none}
-.provas{background:#fff}
-.facts-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.fact{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--bg)}
-.fact h3{font-size:1.02rem;margin-bottom:8px;color:var(--dark)}
-.fact p{color:var(--muted);font-size:.95rem}
-.aviso{background:#fffaf3;border:1px solid #f0dcc1;border-radius:14px;padding:16px 18px;margin-top:22px;font-size:.9rem;color:var(--muted)}
-@media(max-width:900px){
-  .hero-grid,.grid-3,.problem-grid,.facts-grid{grid-template-columns:1fr}
-  .trust{grid-template-columns:repeat(2,1fr)}
-  section{padding:48px 0}
-  .hero{padding:44px 0 32px}
-}
-@media(max-width:520px){
-  .wrap{padding:0 16px}
-  .header-inner{min-height:58px;gap:10px}
-  .brand{font-size:.92rem;line-height:1.3;min-width:0}
-  .nav-cta{font-size:.78rem;padding:8px 12px}
-  h1{font-size:1.85rem}
-  .hero-actions .btn{width:100%}
-  .sticky-inner{padding:0 14px;gap:8px}
-  .sticky-text{font-size:.76rem;min-width:0;line-height:1.3}
-  .sticky .btn{padding:10px 14px;font-size:.8rem}
-  .modal-box{padding:22px}
-  .modal-box h3{font-size:1.3rem}
-  .field-row{grid-template-columns:1fr}
-  .power{padding:36px 20px}
-}
-</style>
 </head>
 <body>
 
-<div class="topbar"><strong>Frete grátis para todo o Brasil</strong> · Envio direto de <strong>Magé/RJ</strong> · Troca em 7 dias por defeito</div>
+<div class="strip">🚚 <b>Frete grátis para todo o Brasil</b> &nbsp;·&nbsp; Envio direto de Magé/RJ &nbsp;·&nbsp; Pagamento seguro no Mercado Pago</div>
 
-<header>
-  <div class="wrap header-inner">
-    <div class="brand">Casa<span>&amp;</span>Ordem · Caixa Organizadora de Joias</div>
-    <button class="nav-cta" type="button" data-open-checkout="129">FAZER ENCOMENDA</button>
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">Caixa organizadora de joias</span>
+      <h1>Suas joias organizadas. <em>Sem nós, sem peças perdidas.</em></h1>
+      <p class="sub">Chega de colar embolado no fundo da gaveta e brinco sem par na hora de sair. Escolha entre <strong>3 modelos</strong> — acrílico, couro ou portátil — e veja <strong>tudo à vista, cada peça no seu lugar</strong>.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#modelos">Quero organizar minhas joias</a>
+        <a class="btn btn-ghost" href="#comparar">Comparar os modelos</a>
+      </div>
+      <div class="trust-row">
+        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Frete grátis p/ todo o Brasil</span>
+        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Pix ou cartão no Mercado Pago</span>
+        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Troca por defeito em 7 dias</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img class="main-img" id="heroImg" src="01.jpg" alt="Caixa organizadora de joias em acrílico transparente com 3 camadas, cheia de anéis e brincos organizados" width="1024" height="1024" />
+      <div class="price-chip">
+        <div><div class="from">A partir de</div><div class="val">R$ 89,90</div></div>
+        <span class="free">Frete grátis</span>
+      </div>
+      <div class="hero-thumbs" role="group" aria-label="Ver foto de cada modelo">
+        <div><button type="button" data-hero="01.jpg" data-alt="Caixa organizadora de joias em acrílico transparente com 3 camadas" aria-pressed="true"><img src="01.jpg" alt="" loading="lazy" /></button><div class="cap">Acrílico · R$ 129,90</div></div>
+        <div><button type="button" data-hero="02.jpg" data-alt="Caixa organizadora de joias em couro preto aberta, com colares pendurados na tampa" aria-pressed="false"><img src="02.jpg" alt="" loading="lazy" /></button><div class="cap">Couro · R$ 149,90</div></div>
+        <div><button type="button" data-hero="03.jpg" data-alt="Porta joias portátil para viagem em várias cores, aberto com brincos e anéis" aria-pressed="false"><img src="03.jpg" alt="" loading="lazy" /></button><div class="cap">Portátil · R$ 89,90</div></div>
+      </div>
+    </div>
   </div>
 </header>
 
-<main>
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="badges-row">
-        <span class="badge free-ship">🚚 Frete grátis para todo o Brasil</span>
-        <span class="badge">📦 Enviado de Magé/RJ</span>
-        <span class="badge">🔄 Troca em 7 dias por defeito</span>
-        <span class="badge">💳 Pagamento no Mercado Pago</span>
-      </div>
-      <h1>Caixa Organizadora de Joias: organize suas peças sem embolar</h1>
-      <p class="gancho">Chega de colares embolados e bijuterias perdidas.</p>
-      <p class="lead">3 modelos para brincos, anéis e colares com <strong>frete grátis para todo o Brasil</strong>: acrílico de 3 camadas (R$ 129,90), couro de 2 camadas (R$ 149,90) e porta joias portátil (R$ 89,90). Primeiro você informa a entrega, depois escolhe e paga no Mercado Pago.</p>
-      <div class="hero-actions">
-        <button class="btn" type="button" data-open-checkout="129">FAZER ENCOMENDA</button>
-        <a class="btn secondary" href="#modelos">Ver os 3 modelos</a>
-      </div>
+<!-- PROBLEMA -->
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>O problema não é falta de peça bonita. É não ter onde guardá-la.</h2>
+      <p>Quem tem várias bijuterias e joias conhece bem estas três cenas:</p>
     </div>
-    <div class="hero-figure">
-      <img src="01.jpg" alt="Caixa organizadora de joias em acrílico transparente com 3 camadas para brincos, anéis e colares" fetchpriority="high" />
-      <p class="hero-caption">Acrílico 3 camadas · 24 x 13 x 10 cm · Frete grátis para todo o Brasil</p>
+    <div class="pains">
+      <article class="pain">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="3.2"/><circle cx="17" cy="17" r="3.2"/><path d="M9.5 9.5c3 3 2 5 5 5M14.5 14.5c-3-3-2-5-5-5" opacity="0"/><path d="M10 7h7a3 3 0 0 1 0 6h-3"/></svg></div>
+        <h3>Nós e atrito</h3>
+        <p>Correntes soltas formam nós difíceis de soltar. Pedras e acabamentos riscam quando ficam jogados na gaveta ou no fundo da bolsa.</p>
+      </article>
+      <article class="pain">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Tempo perdido toda manhã</h3>
+        <p>Minutos preciosos procurando o par certo do brinco ou desembaraçando um colar — justamente quando você está com pressa para sair.</p>
+      </article>
+      <article class="pain">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8.5 11h.01M13.5 11h.01"/></svg></div>
+        <h3>Peças esquecidas</h3>
+        <p>Sem um estojo estruturado, peças somem no fundo da gaveta, da necessaire ou da mala — e você acaba usando sempre as mesmas.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<div class="wrap">
-  <div class="trust">
-    <div><b>Frete grátis</b><span>Para todo o Brasil · Magé/RJ</span></div>
-    <div><b>3 modelos</b><span>Acrílico, couro e portátil</span></div>
-    <div><b>7 dias</b><span>Troca por defeito</span></div>
-    <div><b>2 passos</b><span>Dados de entrega antes de pagar</span></div>
-  </div>
-</div>
-
-<section class="problem">
+<!-- MODELOS -->
+<section class="sec" id="modelos" style="padding-top:10px">
   <div class="wrap">
-    <h2 class="section-title">Por que ter várias bijuterias sem organização custa tempo</h2>
-    <p class="section-sub">O problema não é a falta de peças bonitas. É não ter onde guardá-las.</p>
-    <div class="problem-grid">
-      <div class="problem-card"><h3>Nós e atrito</h3><p>Correntes formam nós difíceis de soltar, e pedras e acabamentos sofrem atrito quando ficam soltos na gaveta ou no fundo da bolsa.</p></div>
-      <div class="problem-card"><h3>Tempo perdido</h3><p>Você perde minutos toda manhã procurando o par certo ou desembaraçando um colar antes de sair.</p></div>
-      <div class="problem-card"><h3>Peças esquecidas</h3><p>Em apartamentos pequenos ou malas de viagem, sem um estojo estruturado, as peças se perdem no fundo da gaveta.</p></div>
+    <div class="sec-head">
+      <span class="tag">Escolha primeiro, pague depois</span>
+      <h2>Os 3 modelos</h2>
+      <p>Todos com <strong>frete grátis para todo o Brasil</strong> e envio direto de Magé/RJ. Toque nas fotos para ver os detalhes de cada um e escolha o seu — os dados de entrega vêm só no final, na hora de fechar.</p>
     </div>
-  </div>
-</section>
 
-<section id="modelos">
-  <div class="wrap">
-    <h2 class="section-title">Escolha o modelo</h2>
-    <p class="section-sub">Frete grátis para todo o Brasil em todos os modelos. Escolha pelo material, pela capacidade ou pelo uso; todos saem de Magé/RJ.</p>
-    <div class="grid-3">
-
-      <article class="card">
-        <img class="main" id="foto-129" src="01.jpg" alt="Porta joia acrílico com 3 camadas" loading="lazy" />
-        <div class="thumbs" data-gallery="foto-129">
-          <img src="01.jpg" alt="Vista principal do porta joias acrílico" class="ativa" loading="lazy" />
-          <img src="04.jpg" alt="Detalhe do porta joias acrílico" loading="lazy" />
-          <img src="05.jpg" alt="Divisórias do organizador" loading="lazy" />
-          <img src="06.jpg" alt="Vista interna das camadas" loading="lazy" />
-          <img src="07.jpg" alt="Organizador acrílico pronto para uso" loading="lazy" />
+    <!-- Acrílico -->
+    <article class="prod" data-product-card="acrilico">
+      <div class="prod-grid">
+        <div class="prod-media">
+          <img class="big" src="01.jpg" alt="Porta joia em acrílico transparente com 3 camadas" width="1024" height="1024" />
+          <div class="thumbs">
+            <button type="button" aria-pressed="true"><img src="01.jpg" alt="Vista principal do porta joias acrílico" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="04.jpg" alt="Detalhe do porta joias acrílico" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="05.jpg" alt="Divisórias do organizador em acrílico" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="06.jpg" alt="Vista interna das camadas do organizador" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="07.jpg" alt="Organizador acrílico pronto para uso" loading="lazy" /></button>
+          </div>
         </div>
-        <div class="card-body">
+        <div class="prod-body">
+          <span class="prod-badge">Mais espaço · Tudo à vista</span>
           <h3>Porta Joia Acrílico · 3 Camadas</h3>
-          <p class="rating">Frete grátis para todo o Brasil · Envio direto de Magé/RJ</p>
-          <ul class="features">
-            <li>Acrílico transparente com 3 camadas e divisórias</li>
-            <li>24 x 13 x 10 cm: brincos, anéis, colares e pulseiras</li>
-            <li>Ideal para deixar o necessaire sempre visível</li>
+          <p class="prod-for">Para quem tem muitas peças e quer enxergar a coleção inteira sem abrir gaveta por gaveta.</p>
+          <ul class="specs">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>3 camadas com divisórias</b> em acrílico transparente</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>24 × 13 × 10 cm</b> — brincos, anéis, colares e pulseiras</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span>Interior aveludado que <b>protege do atrito</b></span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span>Precisa de mais espaço? <b>Compre 2 e empilhe</b></span></li>
           </ul>
-          <div class="price">R$ 129,90</div>
-          <div class="card-actions">
-            <button class="btn small" type="button" data-open-checkout="129">Pedir este</button>
+          <div class="colors"><span class="lbl">Cor:</span><span class="color-name">Transparente</span></div>
+          <div class="prod-foot">
+            <div class="price"><div class="val">R$ 129,90</div><div class="note">✓ Frete grátis incluído</div><div class="note2">Pix ou cartão pelo Mercado Pago</div></div>
+            <button class="btn btn-primary" type="button" data-choose="acrilico">Escolher este modelo</button>
+            <a class="btn btn-whatsapp" href="#" data-wa-model="acrilico" role="button">Comprar pelo WhatsApp</a>
           </div>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <article class="card">
-        <img class="main" id="foto-149" src="02.jpg" alt="Caixa organizadora de joias em couro com duas camadas" loading="lazy" />
-        <div class="thumbs" data-gallery="foto-149">
-          <img src="02.jpg" alt="Vista principal da caixa de couro" class="ativa" loading="lazy" />
-          <img src="08.jpg" alt="Caixa de couro aberta" loading="lazy" />
-          <img src="09.jpg" alt="Compartimentos internos da caixa de couro" loading="lazy" />
-          <img src="10.jpg" alt="Fecho da caixa de couro" loading="lazy" />
-          <img src="11.jpg" alt="Caixa organizadora de couro" loading="lazy" />
+    <!-- Couro -->
+    <article class="prod" data-product-card="couro">
+      <div class="prod-grid">
+        <div class="prod-media">
+          <img class="big" src="02.jpg" alt="Caixa organizadora de joias em couro com duas camadas, aberta" width="762" height="762" />
+          <div class="thumbs">
+            <button type="button" aria-pressed="true"><img src="02.jpg" alt="Vista principal da caixa de couro" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="08.jpg" alt="Caixa de couro aberta" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="09.jpg" alt="Compartimentos internos da caixa de couro" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="10.jpg" alt="Fecho da caixa de couro" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="11.jpg" alt="Caixa organizadora de couro fechada" loading="lazy" /></button>
+          </div>
         </div>
-        <div class="card-body">
+        <div class="prod-body">
+          <span class="prod-badge">O mais elegante · Com fecho</span>
           <h3>Caixa em Couro · 2 Camadas</h3>
-          <p class="rating">Frete grátis para todo o Brasil · Envio direto de Magé/RJ</p>
-          <ul class="features">
-            <li>Couro com duas camadas e fecho</li>
-            <li>23 x 17,3 x 8,5 cm: anéis, colares e brincos</li>
-            <li>Cores preto, branco, rosa e verde</li>
+          <p class="prod-for">Para quem quer organização com presença: fica linda sobre a penteadeira e protege tudo com fecho.</p>
+          <ul class="specs">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>2 camadas com fecho</b> — colares pendurados na tampa, sem embolar</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>23 × 17,3 × 8,5 cm</b> — anéis, colares, brincos e relógio</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span>Ótima também para <b>presentear</b></span></li>
           </ul>
-          <div class="price">R$ 149,90</div>
-          <div class="card-actions">
-            <button class="btn small" type="button" data-open-checkout="149">Pedir este</button>
+          <div class="colors" data-colors="couro">
+            <span class="lbl">Cor:</span>
+            <button type="button" class="dot" style="background:#1d1a17" data-color="Preto" aria-pressed="true" aria-label="Cor preto"></button>
+            <button type="button" class="dot" style="background:#f4efe8" data-color="Branco" aria-pressed="false" aria-label="Cor branco"></button>
+            <button type="button" class="dot" style="background:#e8a7b8" data-color="Rosa" aria-pressed="false" aria-label="Cor rosa"></button>
+            <button type="button" class="dot" style="background:#5d7261" data-color="Verde" aria-pressed="false" aria-label="Cor verde"></button>
+            <span class="color-name">Preto</span>
+          </div>
+          <div class="prod-foot">
+            <div class="price"><div class="val">R$ 149,90</div><div class="note">✓ Frete grátis incluído</div><div class="note2">Pix ou cartão pelo Mercado Pago</div></div>
+            <button class="btn btn-primary" type="button" data-choose="couro">Escolher este modelo</button>
+            <a class="btn btn-whatsapp" href="#" data-wa-model="couro" role="button">Comprar pelo WhatsApp</a>
           </div>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <article class="card">
-        <img class="main" id="foto-89" src="03.jpg" alt="Porta joias grande portátil para viagem" loading="lazy" />
-        <div class="thumbs" data-gallery="foto-89">
-          <img src="03.jpg" alt="Vista principal do estojo portátil" class="ativa" loading="lazy" />
-          <img src="12.jpg" alt="Estojo portátil aberto" loading="lazy" />
-          <img src="13.jpg" alt="Compartimentos do estojo de viagem" loading="lazy" />
-          <img src="14.jpg" alt="Porta joias portátil fechado" loading="lazy" />
-          <img src="15.jpg" alt="Estojo para brincos, anéis e pulseiras" loading="lazy" />
+    <!-- Portátil -->
+    <article class="prod" data-product-card="portatil">
+      <div class="prod-grid">
+        <div class="prod-media">
+          <img class="big" src="03.jpg" alt="Porta joias portátil grande para viagem, em várias cores" width="800" height="800" />
+          <div class="thumbs">
+            <button type="button" aria-pressed="true"><img src="03.jpg" alt="Vista principal do estojo portátil" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="12.jpg" alt="Estojo portátil aberto" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="13.jpg" alt="Compartimentos do estojo de viagem" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="14.jpg" alt="Porta joias portátil fechado" loading="lazy" /></button>
+            <button type="button" aria-pressed="false"><img src="15.jpg" alt="Estojo para brincos, anéis e pulseiras" loading="lazy" /></button>
+          </div>
         </div>
-        <div class="card-body">
+        <div class="prod-body">
+          <span class="prod-badge">Para viagem · Cabe na bolsa</span>
           <h3>Porta Joias Portátil para Viagem</h3>
-          <p class="rating">Frete grátis para todo o Brasil · Envio direto de Magé/RJ</p>
-          <ul class="features">
-            <li>Estojo portátil com compartimentos internos</li>
-            <li>Ideal para mala, bolsa e viagem</li>
-            <li>Disponível em 8 cores</li>
+          <p class="prod-for">Para levar suas peças na mala ou na bolsa do dia a dia, protegidas e separadas — sem enrolar em papel ou saquinho.</p>
+          <ul class="specs">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Compartimentos internos</b> para brincos, anéis e pulseiras</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span>Formato compacto: <b>cabe na mala e na bolsa</b></span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span>Colares presos na aba interna, <b>sem nós na chegada</b></span></li>
           </ul>
-          <div class="price">R$ 89,90</div>
-          <div class="card-actions">
-            <button class="btn small" type="button" data-open-checkout="89">Pedir este</button>
+          <div class="colors"><span class="lbl">Cores:</span><span class="color-name">Disponível em 8 cores — escolha a sua no fechamento do pedido</span></div>
+          <div class="prod-foot">
+            <div class="price"><div class="val">R$ 89,90</div><div class="note">✓ Frete grátis incluído</div><div class="note2">Pix ou cartão pelo Mercado Pago</div></div>
+            <button class="btn btn-primary" type="button" data-choose="portatil">Escolher este modelo</button>
+            <a class="btn btn-whatsapp" href="#" data-wa-model="portatil" role="button">Comprar pelo WhatsApp</a>
           </div>
         </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- COMPARAR -->
+<section class="sec" id="comparar" style="padding-top:6px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Compare e escolha em 30 segundos</h2>
+      <p>Na dúvida entre dois modelos? A diferença está no uso: ver tudo de uma vez, elegância na penteadeira ou praticidade na mala.</p>
+    </div>
+    <table class="cmp-table">
+      <thead><tr><th>Modelo</th><th>Material</th><th>Medidas</th><th>Cores</th><th>Ideal para</th><th>Preço</th></tr></thead>
+      <tbody>
+        <tr><td>Acrílico 3 camadas</td><td>Acrílico transparente</td><td>24 × 13 × 10 cm</td><td>Transparente</td><td>Ver a coleção toda sem abrir</td><td class="p">R$ 129,90</td></tr>
+        <tr><td>Couro 2 camadas</td><td>Couro com fecho</td><td>23 × 17,3 × 8,5 cm</td><td>Preto, branco, rosa, verde</td><td>Penteadeira e presente</td><td class="p">R$ 149,90</td></tr>
+        <tr><td>Portátil viagem</td><td>Estojo compartimentado</td><td>Para mala e bolsa</td><td>8 cores</td><td>Viagem e dia a dia fora de casa</td><td class="p">R$ 89,90</td></tr>
+      </tbody>
+    </table>
+    <div class="cmp-cards">
+      <div class="cmp-card"><h3>Acrílico · 3 camadas</h3><dl><dt>Material</dt><dd>Acrílico transparente</dd><dt>Medidas</dt><dd>24 × 13 × 10 cm</dd><dt>Cores</dt><dd>Transparente</dd><dt>Ideal para</dt><dd>Ver a coleção toda sem abrir</dd><dt>Preço</dt><dd><b>R$ 129,90</b> · frete grátis</dd></dl></div>
+      <div class="cmp-card"><h3>Couro · 2 camadas</h3><dl><dt>Material</dt><dd>Couro com fecho</dd><dt>Medidas</dt><dd>23 × 17,3 × 8,5 cm</dd><dt>Cores</dt><dd>Preto, branco, rosa, verde</dd><dt>Ideal para</dt><dd>Penteadeira e presente</dd><dt>Preço</dt><dd><b>R$ 149,90</b> · frete grátis</dd></dl></div>
+      <div class="cmp-card"><h3>Portátil · Viagem</h3><dl><dt>Material</dt><dd>Estojo compartimentado</dd><dt>Medidas</dt><dd>Para mala e bolsa</dd><dt>Cores</dt><dd>8 cores</dd><dt>Ideal para</dt><dd>Viagem e dia a dia fora de casa</dd><dt>Preço</dt><dd><b>R$ 89,90</b> · frete grátis</dd></dl></div>
+    </div>
+    <p style="margin-top:16px;color:var(--ink2);font-size:15px"><b>Dica de medida:</b> confira as medidas com uma régua na sua penteadeira antes de escolher. Se a coleção for grande, duas caixas empilhadas resolvem de vez.</p>
+  </div>
+</section>
+
+<!-- PEDIDO -->
+<section class="sec builder-sec" id="pedido">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Como funciona agora</span>
+      <h2>Monte seu pedido: modelo primeiro, pagamento por último</h2>
+      <p>1) Escolha o modelo &nbsp;·&nbsp; 2) Informe a entrega &nbsp;·&nbsp; 3) Pague no checkout seguro do Mercado Pago. Simples assim — nada de preencher formulário antes de decidir.</p>
+    </div>
+    <div class="builder">
+      <div>
+        <div class="step">
+          <div class="step-head"><span class="step-num">1</span><h3>Escolha o modelo</h3></div>
+          <div class="model-opts" role="radiogroup" aria-label="Modelo da caixa">
+            <button type="button" class="model-opt" role="radio" aria-checked="true" data-model="acrilico">
+              <img src="01.jpg" alt="" /><span><span class="nm">Acrílico · 3 camadas</span><br /><span class="ds">24 × 13 × 10 cm · transparente · tudo à vista</span></span><span class="pr">R$ 129,90</span>
+            </button>
+            <button type="button" class="model-opt" role="radio" aria-checked="false" data-model="couro">
+              <img src="02.jpg" alt="" /><span><span class="nm">Couro · 2 camadas</span><br /><span class="ds">23 × 17,3 × 8,5 cm · com fecho · 4 cores</span></span><span class="pr">R$ 149,90</span>
+            </button>
+            <button type="button" class="model-opt" role="radio" aria-checked="false" data-model="portatil">
+              <img src="03.jpg" alt="" /><span><span class="nm">Portátil · Viagem</span><br /><span class="ds">Cabe na mala e na bolsa · 8 cores</span></span><span class="pr">R$ 89,90</span>
+            </button>
+          </div>
+          <div style="margin-top:18px" id="builderColorWrap">
+            <div class="colors" id="builderColors" style="margin-top:0"></div>
+          </div>
+          <div style="margin-top:18px">
+            <div class="qty-row">
+              <span style="font-weight:700;font-size:14.5px">Quantidade</span>
+              <span class="qty"><button type="button" id="qtyMinus" aria-label="Diminuir quantidade">−</button><output id="qtyOut" aria-live="polite">1</output><button type="button" id="qtyPlus" aria-label="Aumentar quantidade">+</button></span>
+              <span class="kit-hint" id="kitHint">💡 Muita peça? <b>2 caixas empilham</b> e organizam a coleção inteira.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-head"><span class="step-num">2</span><h3>Dados de entrega</h3></div>
+          <form id="shipForm" novalidate>
+            <div class="field-grid">
+              <div class="field full"><label for="fName">Nome completo</label><input id="fName" name="name" autocomplete="name" placeholder="Quem vai receber" /><span class="err">Informe o nome de quem vai receber.</span></div>
+              <div class="field"><label for="fCep">CEP</label><input id="fCep" name="cep" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" maxlength="9" /><span class="err">Informe um CEP válido (8 números).</span></div>
+              <div class="field"><label for="fZap">WhatsApp (com DDD)</label><input id="fZap" name="whatsapp" inputmode="tel" autocomplete="tel" placeholder="(21) 99999-9999" /><span class="err">Informe o WhatsApp com DDD.</span></div>
+            </div>
+            <p id="cepInfo" style="margin-top:12px;font-size:14px;color:var(--green);font-weight:600"></p>
+            <p style="margin-top:14px;font-size:14px;color:var(--muted)">O prazo de entrega é calculado pelo seu CEP na etapa de pagamento. O envio sai de Magé/RJ após a confirmação do pagamento.</p>
+          </form>
+        </div>
+      </div>
+
+      <aside class="summary" aria-label="Resumo do pedido">
+        <h3>Resumo do pedido</h3>
+        <div class="sum-line"><span>Modelo</span><span id="sumModel">Acrílico · 3 camadas</span></div>
+        <div class="sum-line"><span>Cor</span><span id="sumColor">Transparente</span></div>
+        <div class="sum-line"><span>Quantidade</span><span id="sumQty">1</span></div>
+        <div class="sum-line"><span>Envio</span><span>De Magé/RJ p/ todo o Brasil</span></div>
+        <div class="sum-total"><span class="t">Total</span><span class="v" id="sumTotal">R$ 129,90</span></div>
+        <div class="free">Frete grátis já incluído ✓</div>
+        <div class="qty-note" id="qtyNote" style="display:none;margin-top:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.5"></div>
+        <a class="btn btn-whatsapp" id="waBuyBtn" href="#" target="_blank" rel="noopener" style="width:100%">Comprar pelo WhatsApp</a>
+        <button class="btn btn-primary" type="button" id="payBtn" style="width:100%">Pagar no site (Mercado Pago) →</button>
+        <button class="copy-btn" type="button" id="copyBtn">Copiar resumo do pedido</button>
+        <a class="copy-btn" id="waBtn" href="#" target="_blank" rel="noopener" style="display:none;text-align:center;text-decoration:none">Enviar resumo no WhatsApp</a>
+        <div class="form-ok" id="formOk" role="status"></div>
+        <p class="micro">Pagamento processado pelo <b>Mercado Pago</b> (Pix ou cartão). Seus dados de entrega são usados apenas para este envio.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIAS -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Comprar sem risco</h2>
+      <p>As condições, escritas de forma simples — sem letra miúda escondida.</p>
+    </div>
+    <div class="guarantees">
+      <article class="guar">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Troca por defeito em 7 dias</h3>
+        <p>Se a sua caixa chegar com defeito, você tem até 7 dias após o recebimento para solicitar a troca. Guarde a embalagem até conferir o produto.</p>
       </article>
+      <article class="guar">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div>
+        <h3>Arrependimento também é direito</h3>
+        <p>Comprou online e mudou de ideia? O Código de Defesa do Consumidor (art. 49) garante 7 dias, contados do recebimento, para desistir da compra feita fora da loja física.</p>
+      </article>
+      <article class="guar">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></div>
+        <h3>Pagamento no Mercado Pago</h3>
+        <p>Você paga no checkout do Mercado Pago, com Pix ou cartão — seus dados de pagamento não passam pela loja e a confirmação libera o envio.</p>
+      </article>
+      <article class="guar">
+        <div class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11v9H3zM14 11h4l3 3v3h-7z"/><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></div>
+        <h3>Frete grátis, sem surpresa</h3>
+        <p>O preço que você vê é o preço final do produto: frete grátis para todo o Brasil, em qualquer modelo. Envio direto de Magé/RJ; o prazo varia conforme o CEP.</p>
+      </article>
+    </div>
 
+    <div class="fit">
+      <h3>Vale para você se…</h3>
+      <ul>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Você perde tempo desembaraçando colares ou procurando pares de brinco</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Sua coleção cresceu e a gaveta (ou a necessaire) não dá mais conta</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Você viaja e quer levar as peças protegidas, sem enrolar em papel</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.6" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Você quer um presente útil e bonito para quem ama acessórios</li>
+      </ul>
+      <p style="margin-top:16px;font-size:14.5px;color:var(--muted)"><b>Cuidado com o acrílico:</b> o modelo transparente é delicado — evite quedas e impactos fortes para não riscar nem trincar.</p>
     </div>
   </div>
 </section>
 
-<section class="provas">
+<!-- FAQ -->
+<section class="sec" style="padding-top:6px">
   <div class="wrap">
-    <h2 class="section-title">Antes de escolher</h2>
-    <p class="section-sub">Informações do produto para você decidir com segurança.</p>
-    <div class="facts-grid">
-      <div class="fact"><h3>Medidas</h3><p>Acrílico: 24 x 13 x 10 cm. Couro: 23 x 17,3 x 8,5 cm. Portátil: estojo de viagem, cabe na mala e na bolsa.</p></div>
-      <div class="fact"><h3>Envio e frete</h3><p>Frete grátis para todo o Brasil, enviado direto de Magé/RJ para o endereço informado nos dados de entrega. O prazo depende do CEP de destino.</p></div>
-      <div class="fact"><h3>Troca</h3><p>Troca por defeito em até 7 dias após o recebimento.</p></div>
-      <div class="fact"><h3>Cuidado</h3><p>O modelo de acrílico é transparente: evite quedas e impactos fortes para não riscar nem trincar.</p></div>
-    </div>
-    <p class="aviso"><strong>Dica:</strong> confira as medidas antes de escolher. Se precisar de mais espaço, compre mais de uma caixa e empilhe.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2 class="section-title">Compare e escolha</h2>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Modelo</th><th>Material</th><th>Medidas</th><th>Cores</th><th>Frete</th><th>Preço</th></tr></thead>
-        <tbody>
-          <tr><td>Acrílico 3 camadas</td><td>Acrílico transparente</td><td>24 x 13 x 10 cm</td><td>Transparente</td><td>Frete grátis para todo o Brasil</td><td>R$ 129,90</td></tr>
-          <tr><td>Couro 2 camadas</td><td>Couro com fecho</td><td>23 x 17,3 x 8,5 cm</td><td>Preto, branco, rosa, verde</td><td>Frete grátis para todo o Brasil</td><td>R$ 149,90</td></tr>
-          <tr><td>Portátil viagem</td><td>Estojo compartimentado</td><td>Para mala e bolsa</td><td>8 cores</td><td>Frete grátis para todo o Brasil</td><td>R$ 89,90</td></tr>
-        </tbody>
-      </table>
+    <div class="sec-head"><h2>Perguntas frequentes</h2></div>
+    <div class="faq">
+      <details><summary>Vocês enviam para todo o Brasil?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Sim. O frete é grátis para todo o Brasil, em todos os modelos, com envio direto de Magé/RJ para o endereço que você informar no fechamento do pedido.</p></details>
+      <details><summary>Como faço para comprar?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Primeiro escolha o modelo e a cor nesta página. Depois informe os dados de entrega e finalize o pagamento no checkout seguro do Mercado Pago (Pix ou cartão), já com frete grátis.</p></details>
+      <details><summary>Qual é o prazo de entrega?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">O pedido é despachado de Magé/RJ após a confirmação do pagamento. O prazo até a sua casa depende do CEP de destino e é exibido na etapa de pagamento.</p></details>
+      <details><summary>E se o produto chegar com defeito?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Você tem até 7 dias após o recebimento para solicitar a troca por defeito. E, por ser compra online, o CDC também garante 7 dias para arrependimento, contados do recebimento.</p></details>
+      <details><summary>Qual modelo é o certo para mim?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Acrílico 3 camadas para ver tudo sem abrir e guardar a coleção maior; couro 2 camadas para um visual elegante na penteadeira (e para presente); portátil para viagem, mala e bolsa.</p></details>
+      <details><summary>O porta joias de acrílico é grande?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Mede 24 × 13 × 10 cm e comporta anéis, brincos, colares e pulseiras nas 3 camadas. Confira as medidas na sua penteadeira antes de fechar — se faltar espaço, duas unidades empilham.</p></details>
+      <details><summary>O acrílico é resistente?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">É acrílico transparente com interior aveludado. Ele organiza e protege do atrito do dia a dia, mas evite quedas e impactos fortes para não riscar nem trincar.</p></details>
     </div>
   </div>
 </section>
 
-<section class="how" id="como-funciona">
+<!-- FINAL -->
+<section class="sec" style="padding-top:0">
   <div class="wrap">
-    <h2 class="section-title" style="text-align:center">Como funciona</h2>
-    <div class="how-box">
-      <p>1. Preencha seus dados de entrega. 2. Escolha o modelo e pague no checkout seguro do Mercado Pago com <strong>frete grátis para todo o Brasil</strong>. Enviamos direto de Magé/RJ.</p>
-      <button class="btn" type="button" data-open-checkout="129">COMEÇAR ENCOMENDA</button>
+    <div class="final">
+      <h2>Sua coleção organizada e à vista, todos os dias.</h2>
+      <p>Frete grátis para todo o Brasil · 3 modelos a partir de R$ 89,90 · envio de Magé/RJ · troca por defeito em 7 dias.</p>
+      <a class="btn btn-primary" href="#pedido" style="font-size:17.5px;padding:16px 32px">Quero organizar minhas joias</a>
     </div>
   </div>
 </section>
-
-<section>
-  <div class="wrap">
-    <h2 class="section-title">Perguntas frequentes</h2>
-    <details><summary>Vocês enviam para todo o Brasil?</summary><p>Sim. Frete grátis para todo o Brasil, com envio direto de Magé/RJ para o endereço informado nos dados de entrega.</p></details>
-    <details><summary>Como faço para encomendar?</summary><p>Primeiro preencha os dados de entrega. Depois escolha o modelo e pague no checkout seguro do Mercado Pago com frete grátis para todo o Brasil.</p></details>
-    <details><summary>Qual o prazo de envio?</summary><p>O pedido tem frete grátis para todo o Brasil e é enviado de Magé/RJ depois da confirmação. O prazo de entrega depende do CEP de destino.</p></details>
-    <details><summary>E se o produto chegar com defeito?</summary><p>Você tem 7 dias para solicitar a troca por defeito.</p></details>
-    <details><summary>Como escolho o modelo certo?</summary><p>Acrílico 3 camadas para ver tudo sem abrir, couro 2 camadas para um visual mais elegante e porta joias portátil para viagem.</p></details>
-    <details><summary>O porta joias acrílico é grande?</summary><p>Mede 24 x 13 x 10 cm. Confira as medidas antes de escolher. Cabe anéis, brincos, colares e pulseiras.</p></details>
-    <details><summary>O acrílico é resistente?</summary><p>É acrílico transparente. Evite quedas e impactos fortes para não riscar nem trincar.</p></details>
-  </div>
-</section>
-
-<section id="pedido">
-  <div class="wrap">
-    <div class="power">
-      <h3>Sua coleção organizada e à vista todos os dias.</h3>
-      <p>Frete grátis para todo o Brasil · 3 modelos · envio direto de Magé/RJ · troca por defeito em 7 dias</p>
-      <button class="btn" type="button" data-open-checkout="129">FAZER ENCOMENDA</button>
-    </div>
-  </div>
-</section>
-</main>
 
 <footer>
-  <div class="wrap">Caixa Organizadora de Joias · Frete grátis para todo o Brasil · Envio direto de Magé/RJ · Troca em 7 dias por defeito.<br><a href="https://docs.google.com/forms/d/e/1FAIpQLScf3jMZB7B8nCgyiXV0DIzjw2jn2-q8BLnLDQ_eYZ6UB-2fCw/viewform" target="_blank" rel="noopener" data-form>Já pagou? Envie seus dados de entrega aqui</a></div>
+  <div class="wrap">
+    <span><b>CaixasJoias</b> · caixasjoias.com.br</span>
+    <span>Envio direto de Magé/RJ · Frete grátis para todo o Brasil</span>
+    <span>Pagamento seguro via Mercado Pago</span>
+    <span><a href="https://docs.google.com/forms/d/e/1FAIpQLScf3jMZB7B8nCgyiXV0DIzjw2jn2-q8BLnLDQ_eYZ6UB-2fCw/viewform" target="_blank" rel="noopener" data-form style="color:inherit">Já pagou? Envie seus dados de entrega aqui</a></span>
+    <span>CNPJ: 69.056.072/0001-57 · Razão social: 69.056.072 CLEVERTON BRAGA SALGADO · MEI — Micro Empresa</span>
+    <span>WhatsApp: <a href="https://wa.me/5521995179870" target="_blank" rel="noopener" style="color:inherit">(21) 99517-9870</a></span>
+  </div>
 </footer>
 
-<div class="sticky">
-  <div class="sticky-inner">
-    <div class="sticky-text">🚚 Frete grátis Brasil · 3 modelos R$ 89–149 · Magé/RJ · 🔄 7 dias troca</div>
-    <button class="btn small" type="button" data-open-checkout="129">FAZER ENCOMENDA</button>
-  </div>
-</div>
-
-<div class="modal" id="checkoutModal" aria-hidden="true">
-  <div class="modal-overlay"></div>
-  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <button class="modal-close" type="button" data-close aria-label="Fechar">×</button>
-    <h3 id="modalTitle">Encomende em 2 passos</h3>
-    <p class="modal-sub">1. Preencha seus dados de entrega. 2. Escolha o modelo e pague com <strong>frete grátis para todo o Brasil</strong>.</p>
-
-    <form id="formEntrega" novalidate>
-      <span class="step-tag">Passo 1: Dados de entrega</span>
-
-      <div class="field">
-        <label for="modeloSelect">Modelo</label>
-        <select id="modeloSelect" name="modelo">
-          <option value="129">Acrílico 3 camadas — R$ 129,90 (Frete grátis para todo o Brasil)</option>
-          <option value="149">Couro 2 camadas — R$ 149,90 (Frete grátis para todo o Brasil)</option>
-          <option value="89">Portátil para viagem — R$ 89,90 (Frete grátis para todo o Brasil)</option>
-        </select>
-      </div>
-
-      <div class="field" id="campoCor">
-        <label for="corSelect">Cor do modelo</label>
-        <select id="corSelect" name="cor"></select>
-      </div>
-
-      <div class="field-row">
-        <div class="field">
-          <label for="nomeInput">Nome completo</label>
-          <input type="text" id="nomeInput" name="nome" placeholder="Seu nome completo" required />
-        </div>
-        <div class="field">
-          <label for="whatsappInput">WhatsApp (com DDD)</label>
-          <input type="tel" id="whatsappInput" name="whatsapp" placeholder="(21) 99999-9999" required />
-        </div>
-      </div>
-
-      <div class="field-row">
-        <div class="field">
-          <label for="cepInput">CEP</label>
-          <input type="text" id="cepInput" name="cep" placeholder="00000-000" maxlength="9" required />
-        </div>
-        <div class="field">
-          <label for="numeroInput">Número e complemento</label>
-          <input type="text" id="numeroInput" name="numero" placeholder="Ex.: 120, apto 202" required />
-        </div>
-      </div>
-
-      <div class="field">
-        <label for="enderecoInput">Endereço (rua, bairro, cidade/UF)</label>
-        <input type="text" id="enderecoInput" name="endereco" placeholder="Preenchido pelo CEP ou digite aqui" required />
-      </div>
-
-      <div class="resumo-pedido" id="resumoPedido">
-        <b>Resumo:</b> Acrílico 3 camadas (Transparente) · <b>R$ 129,90</b> · Frete grátis para todo o Brasil
-      </div>
-
-      <p class="msg-erro" id="msgErro"></p>
-      <button class="btn" type="submit" style="width:100%">SALVAR ENTREGA E IR PARA PAGAMENTO</button>
-    </form>
-
-    <div class="msg-ok" id="msgOk">Dados de entrega registrados! Conclua o pagamento no checkout do Mercado Pago abaixo.</div>
-
-    <div class="checkout-box" id="checkoutBox">
-      <span class="step-tag">Passo 2: Pagamento no Mercado Pago</span>
-      <a class="modal-option" id="linkCheckoutSelecionado" data-checkout-ativo href="#" target="_blank" rel="noopener">
-        <span id="textoCheckoutSelecionado">Pagar Acrílico 3 camadas</span>
-        <b id="precoCheckoutSelecionado">R$ 129,90</b>
-      </a>
-      <a class="modal-option" id="linkWhatsappResumo" href="#" target="_blank" rel="noopener">
-        <span>Enviar resumo do pedido no WhatsApp</span>
-        <b>Opcional</b>
-      </a>
-      <a class="modal-option" data-form href="https://docs.google.com/forms/d/e/1FAIpQLScf3jMZB7B8nCgyiXV0DIzjw2jn2-q8BLnLDQ_eYZ6UB-2fCw/viewform" target="_blank" rel="noopener">
-        <span>Ou abrir formulário externo de entrega</span>
-        <b>Abrir</b>
-      </a>
-    </div>
-
-    <p class="modal-nota">Pagamento seguro no checkout Mercado Pago · Frete grátis para todo o Brasil · Envio direto de Magé/RJ.</p>
+<!-- STICKY BAR (mobile) -->
+<div class="stickybar" aria-hidden="false">
+  <div class="in">
+    <div class="who"><div class="n" id="barName">Acrílico · 3 camadas</div><div class="p"><span id="barPrice">R$ 129,90</span> <small>frete grátis</small></div></div>
+    <a class="btn btn-whatsapp" id="barWaBtn" href="#" target="_blank" rel="noopener" aria-label="Comprar pelo WhatsApp">WhatsApp</a>
+    <a class="btn btn-primary" href="#pedido">Comprar agora</a>
   </div>
 </div>
 
 <script>
-/* Configure aqui a URL do seu Google Apps Script Web App ou chave Web3Forms, se desejar envio automático */
-const ENDPOINT_PEDIDOS = "https://script.google.com/macros/s/AKfycby4bZ-Whl7bEDuGNKuJhWQDOxhYJT63gOA_nufAqH3qnfGHOm1C2DFKg2ZmdPKfS1eypw/exec";
-const WHATSAPP_LOJA = "5521995179870";
-
-const CHECKOUT = {
-  "89": "https://mpago.la/16pFMo9",
-  "129": "https://mpago.la/1XSb7p9",
-  "149": "https://mpago.la/24ixGMd"
-};
-const NOME_MODELO = {
-  "89": "Portátil para viagem",
-  "129": "Acrílico 3 camadas",
-  "149": "Couro 2 camadas"
-};
-const PRECO_MODELO = {
-  "89": "R$ 89,90",
-  "129": "R$ 129,90",
-  "149": "R$ 149,90"
-};
-const PRECO_NUM = { "89": 89.90, "129": 129.90, "149": 149.90 };
-const CORES_POR_MODELO = {
-  "129": ["Transparente"],
-  "149": ["Preto", "Branco", "Rosa", "Verde"],
-  "89": ["Cor 1", "Cor 2", "Cor 3", "Cor 4", "Cor 5", "Cor 6", "Cor 7", "Cor 8"]
-};
-
-const modeloSelect = document.getElementById("modeloSelect");
-const corSelect = document.getElementById("corSelect");
-const campoCor = document.getElementById("campoCor");
-const resumoPedido = document.getElementById("resumoPedido");
-const cepInput = document.getElementById("cepInput");
-const enderecoInput = document.getElementById("enderecoInput");
-const formEntrega = document.getElementById("formEntrega");
-const msgErro = document.getElementById("msgErro");
-const msgOk = document.getElementById("msgOk");
-const checkoutBox = document.getElementById("checkoutBox");
-const linkCheckoutSelecionado = document.getElementById("linkCheckoutSelecionado");
-const textoCheckoutSelecionado = document.getElementById("textoCheckoutSelecionado");
-const precoCheckoutSelecionado = document.getElementById("precoCheckoutSelecionado");
-const linkWhatsappResumo = document.getElementById("linkWhatsappResumo");
-
-function atualizarOpcoesCor(codigo) {
-  const opcoes = CORES_POR_MODELO[codigo] || ["Padrão"];
-  corSelect.innerHTML = "";
-  if (opcoes.length > 1) {
-    const placeholder = document.createElement("option");
-    placeholder.value = "";
-    placeholder.textContent = "Selecione a cor";
-    corSelect.appendChild(placeholder);
-  }
-  opcoes.forEach(function(cor){
-    const opt = document.createElement("option");
-    opt.value = cor;
-    opt.textContent = cor;
-    corSelect.appendChild(opt);
-  });
-  if (opcoes.length === 1) {
-    corSelect.value = opcoes[0];
-  }
-  atualizarResumo();
-}
-
-function atualizarResumo() {
-  const cod = modeloSelect.value;
-  const nome = NOME_MODELO[cod];
-  const preco = PRECO_MODELO[cod];
-  const cor = corSelect.value || "escolha a cor";
-  resumoPedido.innerHTML = "<b>Resumo:</b> " + nome + " (" + cor + ") · <b>" + preco + "</b> · Frete grátis para todo o Brasil";
-  textoCheckoutSelecionado.textContent = "Pagar " + nome + (corSelect.value ? " (" + corSelect.value + ")" : "");
-  precoCheckoutSelecionado.textContent = preco;
-  linkCheckoutSelecionado.href = CHECKOUT[cod] || "#";
-  linkCheckoutSelecionado.dataset.valor = cod;
-}
-
-modeloSelect.addEventListener("change", function(){
-  atualizarOpcoesCor(modeloSelect.value);
-  var dadosVC = { content_name: NOME_MODELO[modeloSelect.value], content_type: "product", currency: "BRL", value: PRECO_NUM[modeloSelect.value] };
-  var idVC = novoEventId("vc");
-  if (typeof fbq === "function") {
-    fbq("track", "ViewContent", dadosVC, { eventID: idVC });
-  }
-  enviarCAPI("ViewContent", idVC, dadosVC);
-});
-corSelect.addEventListener("change", atualizarResumo);
-
-cepInput.addEventListener("blur", function(){
-  const cepLimpo = cepInput.value.replace(/\D/g, "");
-  if (cepLimpo.length !== 8) { return; }
-  fetch("https://viacep.com.br/ws/" + cepLimpo + "/json/")
-    .then(function(res){ return res.json(); })
-    .then(function(data){
-      if (!data.erro && !enderecoInput.value.trim()) {
-        const partes = [data.logradouro, data.bairro, (data.localidade && data.uf) ? (data.localidade + "/" + data.uf) : ""].filter(Boolean);
-        enderecoInput.value = partes.join(" - ");
-      }
-    })
-    .catch(function(){});
-});
-
-formEntrega.addEventListener("submit", function(e){
-  e.preventDefault();
-  msgErro.style.display = "none";
-  msgErro.textContent = "";
-
-  const cod = modeloSelect.value;
-  const cor = corSelect.value.trim();
-  const nome = document.getElementById("nomeInput").value.trim();
-  const whatsapp = document.getElementById("whatsappInput").value.trim();
-  const cep = cepInput.value.trim();
-  const numero = document.getElementById("numeroInput").value.trim();
-  const endereco = enderecoInput.value.trim();
-
-  if (!cor) {
-    msgErro.textContent = "Selecione a cor do modelo antes de avançar.";
-    msgErro.style.display = "block";
-    corSelect.focus();
-    return;
-  }
-  if (!nome || !whatsapp || !cep || !numero || !endereco) {
-    msgErro.textContent = "Preencha nome, WhatsApp, CEP, número e endereço para continuar.";
-    msgErro.style.display = "block";
-    return;
-  }
-
-  atualizarResumo();
-
-  const dadosPedido = {
-    modelo: NOME_MODELO[cod],
-    cor: cor,
-    valor: PRECO_MODELO[cod],
-    frete: "Frete grátis para todo o Brasil",
-    origem: "Magé/RJ",
-    nome: nome,
-    whatsapp: whatsapp,
-    cep: cep,
-    numero: numero,
-    endereco: endereco
+(function(){
+  /* --- Integrações preservadas do site original (IDs e URLs exatos) --- */
+  var ENDPOINT_PEDIDOS = "https://script.google.com/macros/s/AKfycby4bZ-Whl7bEDuGNKuJhWQDOxhYJT63gOA_nufAqH3qnfGHOm1C2DFKg2ZmdPKfS1eypw/exec";
+  var WHATSAPP_LOJA = "5521995179870";
+  var WA_BASE = "https://wa.me/5521995179870";
+  var CHECKOUT = {
+    "89": "https://mpago.la/16pFMo9",
+    "129": "https://mpago.la/1XSb7p9",
+    "149": "https://mpago.la/24ixGMd"
   };
+  var CODE_BY_MODEL = { acrilico: "129", couro: "149", portatil: "89" };
+  var NOME_MODELO = {
+    "89": "Portátil para viagem",
+    "129": "Acrílico 3 camadas",
+    "149": "Couro 2 camadas"
+  };
+  var PRECO_NUM = { "89": 89.90, "129": 129.90, "149": 149.90 };
 
-  if (ENDPOINT_PEDIDOS) {
-    fetch(ENDPOINT_PEDIDOS, {
-      method: "POST",
-      mode: "no-cors",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(dadosPedido)
-    }).catch(function(){});
+  function newId(prefixo){
+    if (typeof novoEventId === "function") { return novoEventId(prefixo); }
+    return (prefixo || "ev") + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8);
+  }
+  function sendCAPI(eventName, eventId, customData, userData){
+    if (typeof enviarCAPI === "function") { enviarCAPI(eventName, eventId, customData, userData); }
   }
 
-  const textoZap = encodeURIComponent(
-    "Olá! Quero confirmar minha encomenda:\n" +
-    "Modelo: " + dadosPedido.modelo + " (" + dadosPedido.cor + ")\n" +
-    "Valor: " + dadosPedido.valor + " · Frete grátis para todo o Brasil\n" +
-    "Nome: " + nome + "\n" +
-    "WhatsApp: " + whatsapp + "\n" +
-    "CEP: " + cep + "\n" +
-    "Endereço: " + endereco + ", " + numero
-  );
-  linkWhatsappResumo.href = "https://wa.me/" + WHATSAPP_LOJA + "?text=" + textoZap;
+  var PRODUCTS = {
+    acrilico:{ name:"Acrílico · 3 camadas", price:129.90, colors:[{name:"Transparente", hex:"#e9e2d8"}], colorNote:null },
+    couro:{ name:"Couro · 2 camadas", price:149.90, colors:[{name:"Preto",hex:"#1d1a17"},{name:"Branco",hex:"#f4efe8"},{name:"Rosa",hex:"#e8a7b8"},{name:"Verde",hex:"#5d7261"}], colorNote:null },
+    portatil:{ name:"Portátil · Viagem", price:89.90, colors:[], colorNote:"Escolha entre 8 cores no fechamento" }
+  };
+  var state = { model:"acrilico", color:"Transparente", qty:1 };
+  var fmt = function(v){ return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}); };
+  function modelCode(){ return CODE_BY_MODEL[state.model]; }
+  function unitPrice(){ return PRODUCTS[state.model].price; }
+  function totalPrice(){ return unitPrice() * state.qty; }
 
-  var dadosLead = { content_name: dadosPedido.modelo, content_type: "product", currency: "BRL", value: PRECO_NUM[cod] };
-  var idLead = novoEventId("lead");
-  var dadosUsuarioLead = {};
-  if (nome) { dadosUsuarioLead.fn = nome.split(" ")[0]; }
-  if (whatsapp) { dadosUsuarioLead.ph = whatsapp; }
-  if (typeof fbq === "function") {
-    fbq("track", "Lead", dadosLead, { eventID: idLead });
-    fbq("track", "AddShippingInfo", {
-      content_name: dadosPedido.modelo,
-      currency: "BRL",
-      value: PRECO_NUM[cod]
-    });
-    fbq("trackCustom", "FormEntregaConcluido", { content_name: dadosPedido.modelo, value: PRECO_NUM[cod] });
+  /* --- Eventos de tracking, mesma semântica do original --- */
+  function trackViewContentFor(cod){
+    var dados = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: PRECO_NUM[cod] };
+    var id = newId("vc");
+    if (typeof fbq === "function") { fbq("track", "ViewContent", dados, { eventID: id }); }
+    sendCAPI("ViewContent", id, dados);
   }
-  enviarCAPI("Lead", idLead, dadosLead, dadosUsuarioLead);
-  if (typeof gtag === "function") {
-    gtag("event", "generate_lead", { currency: "BRL", value: PRECO_NUM[cod], items: [{ item_name: dadosPedido.modelo }] });
-    gtag("event", "add_shipping_info", {
-      currency: "BRL",
-      value: PRECO_NUM[cod],
-      items: [{ item_name: dadosPedido.modelo, item_variant: cor, price: PRECO_NUM[cod] }]
-    });
+  function trackAddToCart(){
+    var cod = modelCode();
+    var dados = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: unitPrice() };
+    var id = newId("atc");
+    if (typeof fbq === "function") { fbq("track", "AddToCart", dados, { eventID: id }); }
+    sendCAPI("AddToCart", id, dados);
+    if (typeof gtag === "function") { gtag("event", "add_to_cart", { currency: "BRL", value: unitPrice(), items: [{ item_name: NOME_MODELO[cod], price: unitPrice() }] }); }
   }
-
-  msgOk.style.display = "block";
-  checkoutBox.classList.add("visivel");
-  checkoutBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
-  setTimeout(function(){
-    window.open(CHECKOUT[cod], "_blank");
-  }, 800);
-});
-
-linkCheckoutSelecionado.addEventListener("click", function(){
-  const cod = linkCheckoutSelecionado.dataset.valor || modeloSelect.value;
-  const valor = PRECO_NUM[cod];
-  const dadosCheckout = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: valor };
-  const idCheckout = novoEventId("ic");
-  const nomeCli = document.getElementById("nomeInput") ? document.getElementById("nomeInput").value.trim() : "";
-  const whatsCli = document.getElementById("whatsappInput") ? document.getElementById("whatsappInput").value.trim() : "";
-  const dadosUsuario = {};
-  if (nomeCli) { dadosUsuario.fn = nomeCli.split(" ")[0]; }
-  if (whatsCli) { dadosUsuario.ph = whatsCli; }
-  if (typeof fbq === "function") {
-    fbq("track", "InitiateCheckout", dadosCheckout, { eventID: idCheckout });
-  }
-  enviarCAPI("InitiateCheckout", idCheckout, dadosCheckout, dadosUsuario);
-  if (typeof gtag === "function") {
-    gtag("event", "begin_checkout", { currency: "BRL", value: valor, items: [{ item_name: NOME_MODELO[cod], price: valor }] });
-  }
-});
-
-document.querySelectorAll("[data-form]").forEach(function(el){
-  el.addEventListener("click", function(){
+  var formEntregaClickFired = false;
+  function trackFormEntregaClick(){
+    if (formEntregaClickFired) { return; }
+    formEntregaClickFired = true;
     if (typeof fbq === "function") { fbq("trackCustom", "FormEntregaClick"); }
     if (typeof gtag === "function") { gtag("event", "form_entrega_click"); }
-  });
-});
+  }
 
-document.querySelectorAll("[data-gallery]").forEach(function(box){
-  const mainImg = document.getElementById(box.dataset.gallery);
-  if (!mainImg) { return; }
-  box.querySelectorAll("img").forEach(function(thumb){
-    thumb.addEventListener("click", function(){
-      mainImg.src = thumb.src;
-      mainImg.alt = thumb.alt;
-      box.querySelectorAll("img").forEach(function(i){ i.classList.remove("ativa"); });
-      thumb.classList.add("ativa");
+  /* hero thumbs */
+  var heroImg = document.getElementById("heroImg");
+  document.querySelectorAll("[data-hero]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll("[data-hero]").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      heroImg.src = btn.getAttribute("data-hero");
+      heroImg.alt = btn.getAttribute("data-alt");
     });
   });
-});
 
-const modal = document.getElementById("checkoutModal");
-function abrirCheckout(codigoModelo){
-  if (codigoModelo && CHECKOUT[codigoModelo]) {
-    modeloSelect.value = codigoModelo;
-    atualizarOpcoesCor(codigoModelo);
-  }
-  msgErro.style.display = "none";
-  msgOk.style.display = "none";
-  checkoutBox.classList.remove("visivel");
-  modal.classList.add("aberto");
-  modal.setAttribute("aria-hidden", "false");
-}
-function fecharCheckout(){
-  modal.classList.remove("aberto");
-  modal.setAttribute("aria-hidden", "true");
-}
-document.querySelectorAll("[data-open-checkout]").forEach(function(btn){
-  btn.addEventListener("click", function(){
-    abrirCheckout(btn.dataset.openCheckout);
-    const cod = btn.dataset.openCheckout || modeloSelect.value;
-    var dadosATC = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: PRECO_NUM[cod] };
-    var idATC = novoEventId("atc");
-    if (typeof fbq === "function") { fbq("track", "AddToCart", dadosATC, { eventID: idATC }); }
-    enviarCAPI("AddToCart", idATC, dadosATC);
-    if (typeof gtag === "function") { gtag("event", "add_to_cart", { currency: "BRL", value: PRECO_NUM[cod], items: [{ item_name: NOME_MODELO[cod], price: PRECO_NUM[cod] }] }); }
+  /* product galleries */
+  document.querySelectorAll("[data-product-card]").forEach(function(card){
+    var big = card.querySelector(".big");
+    card.querySelectorAll(".thumbs button").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        card.querySelectorAll(".thumbs button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+        btn.setAttribute("aria-pressed","true");
+        var img = btn.querySelector("img");
+        big.src = img.src; big.alt = img.alt;
+      });
+    });
+    /* color dots on couro card sync into builder */
+    var dots = card.querySelectorAll("[data-colors] .dot");
+    dots.forEach(function(dot){
+      dot.addEventListener("click", function(){
+        dots.forEach(function(d){ d.setAttribute("aria-pressed","false"); });
+        dot.setAttribute("aria-pressed","true");
+        var nameEl = card.querySelector("[data-colors] .color-name");
+        if(nameEl) nameEl.textContent = dot.getAttribute("data-color");
+        if(state.model === "couro"){ state.color = dot.getAttribute("data-color"); render(); }
+      });
+    });
   });
-});
-document.querySelectorAll("[data-close]").forEach(function(el){
-  el.addEventListener("click", fecharCheckout);
-});
-document.addEventListener("keydown", function(e){
-  if (e.key === "Escape") { fecharCheckout(); }
-});
 
-atualizarOpcoesCor("129");
+  /* builder colors */
+  var builderColors = document.getElementById("builderColors");
+  function renderColors(){
+    builderColors.innerHTML = "";
+    var p = PRODUCTS[state.model];
+    var lbl = document.createElement("span"); lbl.className = "lbl"; lbl.textContent = "Cor:"; builderColors.appendChild(lbl);
+    if(p.colors.length === 0){
+      var note = document.createElement("span"); note.className = "color-name"; note.textContent = p.colorNote; builderColors.appendChild(note);
+      state.color = "A escolher (8 cores)";
+      return;
+    }
+    var found = false;
+    p.colors.forEach(function(c){ if(c.name === state.color) found = true; });
+    if(!found) state.color = p.colors[0].name;
+    p.colors.forEach(function(c){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "dot"; b.style.background = c.hex;
+      b.setAttribute("data-color", c.name); b.setAttribute("aria-label", "Cor " + c.name);
+      b.setAttribute("aria-pressed", c.name === state.color ? "true" : "false");
+      b.addEventListener("click", function(){ state.color = c.name; render(); });
+      builderColors.appendChild(b);
+    });
+    var nm = document.createElement("span"); nm.className = "color-name"; nm.textContent = state.color; builderColors.appendChild(nm);
+  }
+
+  function render(){
+    renderColors();
+    var p = PRODUCTS[state.model];
+    document.getElementById("sumModel").textContent = p.name;
+    document.getElementById("sumColor").textContent = state.color;
+    document.getElementById("sumQty").textContent = state.qty;
+    document.getElementById("sumTotal").textContent = fmt(p.price * state.qty);
+    document.getElementById("qtyOut").textContent = state.qty;
+    document.getElementById("barName").textContent = p.name;
+    document.getElementById("barPrice").textContent = fmt(p.price * state.qty);
+    document.getElementById("kitHint").style.display = state.model === "acrilico" ? "" : "none";
+    var qn = document.getElementById("qtyNote");
+    if (qn) {
+      if (state.qty > 1) {
+        qn.style.display = "block";
+        qn.innerHTML = "Atenção: o link do Mercado Pago é para <b>1 unidade (" + fmt(p.price) + ")</b>. Para " + state.qty + " unidades (total " + fmt(p.price * state.qty) + "), conclua um pagamento por unidade no checkout, ou fale no WhatsApp para fechar o kit de uma vez.";
+      } else {
+        qn.style.display = "none";
+        qn.innerHTML = "";
+      }
+    }
+    document.querySelectorAll(".model-opt").forEach(function(o){
+      o.setAttribute("aria-checked", o.getAttribute("data-model") === state.model ? "true" : "false");
+    });
+  }
+
+  function selectModel(key, scroll){
+    state.model = key;
+    var p = PRODUCTS[key];
+    state.color = p.colors.length ? p.colors[0].name : state.color;
+    render();
+    trackViewContentFor(modelCode());
+    trackAddToCart();
+    if(scroll) {
+      var pedidoEl = document.getElementById("pedido");
+      if (pedidoEl && pedidoEl.scrollIntoView) { pedidoEl.scrollIntoView({behavior:"smooth", block:"start"}); }
+      trackFormEntregaClick();
+    }
+  }
+  document.querySelectorAll(".model-opt").forEach(function(o){
+    o.addEventListener("click", function(){ selectModel(o.getAttribute("data-model"), false); hideOk(); });
+  });
+  document.querySelectorAll("[data-choose]").forEach(function(b){
+    b.addEventListener("click", function(){ selectModel(b.getAttribute("data-choose"), true); });
+  });
+  document.querySelectorAll('a[href="#pedido"]').forEach(function(a){
+    a.addEventListener("click", function(){ trackFormEntregaClick(); });
+  });
+  document.querySelectorAll("[data-form]").forEach(function(el){
+    el.addEventListener("click", function(){ trackFormEntregaClick(); });
+  });
+  document.getElementById("qtyMinus").addEventListener("click", function(){ if(state.qty > 1){ state.qty--; render(); } hideOk(); });
+  document.getElementById("qtyPlus").addEventListener("click", function(){ if(state.qty < 10){ state.qty++; render(); } hideOk(); });
+
+  /* CEP mask + ViaCEP só para validar o CEP e mostrar cidade/UF (não bloqueia a compra) */
+  var cep = document.getElementById("fCep");
+  var cepCidade = "";
+  cep.addEventListener("input", function(){
+    var d = cep.value.replace(/\D/g,"").slice(0,8);
+    cep.value = d.length > 5 ? d.slice(0,5) + "-" + d.slice(5) : d;
+  });
+  cep.addEventListener("blur", function(){
+    var d = cep.value.replace(/\D/g,"");
+    if (d.length !== 8) { return; }
+    fetch("https://viacep.com.br/ws/" + d + "/json/")
+      .then(function(res){ return res.json(); })
+      .then(function(data){
+        if (data.erro) { return; }
+        if (data.localidade) {
+          cepCidade = data.localidade + (data.uf ? " / " + data.uf : "");
+          var info = document.getElementById("cepInfo");
+          if (info) {
+            info.textContent = "Entrega para " + cepCidade + " — o endereço completo a gente combina no WhatsApp.";
+          }
+        }
+      })
+      .catch(function(){});
+  });
+
+  /* WhatsApp mask (DDD + número) */
+  var zap = document.getElementById("fZap");
+  zap.addEventListener("input", function(){
+    var d = zap.value.replace(/\D/g,"").slice(0,11);
+    if (d.length > 6) {
+      zap.value = "(" + d.slice(0,2) + ") " + d.slice(2, d.length > 10 ? 7 : 6) + "-" + d.slice(d.length > 10 ? 7 : 6);
+    } else if (d.length > 2) {
+      zap.value = "(" + d.slice(0,2) + ") " + d.slice(2);
+    } else if (d.length > 0) {
+      zap.value = "(" + d;
+    } else {
+      zap.value = "";
+    }
+  });
+
+  function setInvalid(id, bad){
+    var f = document.getElementById(id).closest(".field");
+    if(f) f.classList.toggle("invalid", bad);
+    return !bad;
+  }
+  function hideOk(){ document.getElementById("formOk").classList.remove("show"); }
+  function validate(){
+    var ok = true;
+    ok = setInvalid("fName", document.getElementById("fName").value.trim().length < 3) && ok;
+    ok = setInvalid("fZap", zap.value.replace(/\D/g,"").length < 10) && ok;
+    ok = setInvalid("fCep", cep.value.replace(/\D/g,"").length !== 8) && ok;
+    return ok;
+  }
+  ["fName","fZap","fCep"].forEach(function(id){
+    document.getElementById(id).addEventListener("input", function(){ setInvalid(id, false); hideOk(); });
+  });
+
+  function summaryText(){
+    var p = PRODUCTS[state.model];
+    var lines = [
+      "Meu pedido — CaixasJoias",
+      "Modelo: " + p.name,
+      "Cor: " + state.color,
+      "Quantidade: " + state.qty,
+      "Total: " + fmt(p.price * state.qty) + " (frete grátis)",
+      "Nome: " + document.getElementById("fName").value.trim(),
+      "WhatsApp: " + zap.value.trim(),
+      "CEP: " + cep.value,
+      "Cidade/UF: " + (cepCidade || "-"),
+      "Endereço: a combinar no WhatsApp"
+    ];
+    return lines.join("\n");
+  }
+
+  document.getElementById("payBtn").addEventListener("click", function(){
+    if(!validate()){
+      var bad = document.querySelector(".field.invalid input");
+      if (bad) { bad.focus(); }
+      var pedidoEl2 = document.getElementById("pedido");
+      if (pedidoEl2 && pedidoEl2.scrollIntoView) { pedidoEl2.scrollIntoView({behavior:"smooth"}); }
+      return;
+    }
+    var cod = modelCode();
+    var p = PRODUCTS[state.model];
+    var nome = document.getElementById("fName").value.trim();
+    var zapV = zap.value.trim();
+    var cepV = cep.value.trim();
+    var total = totalPrice();
+
+    /* Salva o pedido na planilha (mesmo endpoint e campos do original, + quantidade/total).
+       Endereço completo e número não são mais obrigatórios no site: combinados no WhatsApp. */
+    var dadosPedido = {
+      modelo: NOME_MODELO[cod],
+      cor: state.color,
+      valor: fmt(p.price),
+      valor_total: fmt(total),
+      quantidade: state.qty,
+      frete: "Frete grátis para todo o Brasil",
+      origem: "Magé/RJ",
+      nome: nome,
+      whatsapp: zapV,
+      cep: cepV,
+      numero: "",
+      endereco: "A combinar no WhatsApp",
+      cidade: cepCidade
+    };
+    if (ENDPOINT_PEDIDOS) {
+      fetch(ENDPOINT_PEDIDOS, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(dadosPedido)
+      }).catch(function(){});
+    }
+
+    /* Resumo no WhatsApp da loja */
+    var textoZap = encodeURIComponent(
+      "Olá! Quero confirmar minha encomenda:\n" +
+      "Modelo: " + dadosPedido.modelo + " (" + dadosPedido.cor + ")\n" +
+      "Quantidade: " + state.qty + "\n" +
+      "Valor: " + fmt(total) + " · Frete grátis para todo o Brasil\n" +
+      "Nome: " + nome + "\n" +
+      "WhatsApp: " + zapV + "\n" +
+      "CEP: " + cepV + "\n" +
+      "Cidade/UF: " + (cepCidade || "-") + "\n" +
+      "Endereço: a combinar no WhatsApp"
+    );
+    var waBtn = document.getElementById("waBtn");
+    if (waBtn) {
+      waBtn.href = WA_BASE + "?text=" + textoZap;
+      waBtn.style.display = "block";
+    }
+
+    /* Lead + AddShippingInfo (mesma semântica do original; valor = total do pedido) */
+    var dadosLead = { content_name: dadosPedido.modelo, content_type: "product", currency: "BRL", value: total };
+    var idLead = newId("lead");
+    var dadosUsuarioLead = {};
+    if (nome) { dadosUsuarioLead.fn = nome.split(" ")[0]; }
+    if (zapV) { dadosUsuarioLead.ph = zapV; }
+    if (typeof fbq === "function") {
+      fbq("track", "Lead", dadosLead, { eventID: idLead });
+      fbq("track", "AddShippingInfo", { content_name: dadosPedido.modelo, currency: "BRL", value: total });
+      fbq("trackCustom", "FormEntregaConcluido", { content_name: dadosPedido.modelo, value: total });
+    }
+    sendCAPI("Lead", idLead, dadosLead, dadosUsuarioLead);
+    if (typeof gtag === "function") {
+      gtag("event", "generate_lead", { currency: "BRL", value: total, items: [{ item_name: dadosPedido.modelo }] });
+      gtag("event", "add_shipping_info", { currency: "BRL", value: total, items: [{ item_name: dadosPedido.modelo, item_variant: state.color, price: p.price }] });
+    }
+
+    /* InitiateCheckout + begin_checkout, depois abre o link certo do Mercado Pago */
+    var dadosCheckout = { content_name: dadosPedido.modelo, content_type: "product", currency: "BRL", value: total };
+    var idCheckout = newId("ic");
+    if (typeof fbq === "function") {
+      fbq("track", "InitiateCheckout", dadosCheckout, { eventID: idCheckout });
+    }
+    sendCAPI("InitiateCheckout", idCheckout, dadosCheckout, dadosUsuarioLead);
+    if (typeof gtag === "function") {
+      gtag("event", "begin_checkout", { currency: "BRL", value: total, items: [{ item_name: dadosPedido.modelo, price: p.price }] });
+    }
+
+    var ok = document.getElementById("formOk");
+    if (state.qty > 1) {
+      ok.textContent = "✓ Pedido registrado! O link do Mercado Pago é para 1 unidade (" + fmt(p.price) + "). Para " + state.qty + " unidades, conclua um pagamento por unidade no checkout, ou use o WhatsApp abaixo para fechar o kit.";
+    } else {
+      ok.textContent = "✓ Pedido registrado! Abrindo o checkout do Mercado Pago para pagar " + fmt(total) + " com Pix ou cartão — frete grátis.";
+    }
+    ok.classList.add("show");
+    setTimeout(function(){ window.open(CHECKOUT[cod], "_blank", "noopener"); }, 900);
+  });
+
+  /* --- Comprar pelo WhatsApp: CTA principal. O vendedor manda o link do
+     Mercado Pago pelo próprio WhatsApp depois; este fluxo NÃO abre mpago.la --- */
+  function waColorFor(modelKey){
+    var p = PRODUCTS[modelKey];
+    if (modelKey === state.model) { return state.color; }
+    return p.colors.length ? p.colors[0].name : "A escolher (8 cores)";
+  }
+  function waTextFor(modelKey, includeForm){
+    var p = PRODUCTS[modelKey];
+    var lines = [
+      "Olá! Quero comprar pelo WhatsApp:",
+      "Modelo: " + p.name + " (" + waColorFor(modelKey) + ")",
+      "Quantidade: " + state.qty,
+      "Total: " + fmt(p.price * state.qty) + " · Frete grátis para todo o Brasil"
+    ];
+    if (includeForm) {
+      var nm = document.getElementById("fName").value.trim();
+      var cp = cep.value.trim();
+      if (nm) { lines.push("Nome: " + nm); }
+      if (cp) { lines.push("CEP: " + cp); }
+      if (cepCidade) { lines.push("Cidade/UF: " + cepCidade); }
+    }
+    return lines.join("\n");
+  }
+  function waLinkFor(modelKey, includeForm){
+    return WA_BASE + "?text=" + encodeURIComponent(waTextFor(modelKey, includeForm));
+  }
+  function trackWaLead(modelKey){
+    var cod = CODE_BY_MODEL[modelKey];
+    var dados = { content_name: NOME_MODELO[cod], content_type: "product", currency: "BRL", value: PRODUCTS[modelKey].price * state.qty };
+    var idLead = newId("lead");
+    var idContact = newId("ct");
+    if (typeof fbq === "function") {
+      fbq("track", "Lead", dados, { eventID: idLead });
+      fbq("track", "Contact", dados, { eventID: idContact });
+    }
+    sendCAPI("Lead", idLead, dados);
+    sendCAPI("Contact", idContact, dados);
+    if (typeof gtag === "function") {
+      gtag("event", "generate_lead", { currency: "BRL", value: PRODUCTS[modelKey].price * state.qty, items: [{ item_name: NOME_MODELO[cod] }] });
+    }
+  }
+  function saveWaLead(modelKey){
+    var cod = CODE_BY_MODEL[modelKey];
+    var p = PRODUCTS[modelKey];
+    var dadosPedido = {
+      modelo: NOME_MODELO[cod],
+      cor: waColorFor(modelKey),
+      valor: fmt(p.price),
+      valor_total: fmt(p.price * state.qty),
+      quantidade: state.qty,
+      frete: "Frete grátis para todo o Brasil",
+      origem: "whatsapp",
+      origem_envio: "Magé/RJ",
+      nome: document.getElementById("fName").value.trim(),
+      whatsapp: zap.value.trim(),
+      cep: cep.value.trim(),
+      numero: "",
+      endereco: "A combinar no WhatsApp",
+      cidade: cepCidade
+    };
+    if (ENDPOINT_PEDIDOS) {
+      fetch(ENDPOINT_PEDIDOS, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(dadosPedido)
+      }).catch(function(){});
+    }
+  }
+  function buyViaWhatsApp(modelKey, includeForm){
+    saveWaLead(modelKey);
+    trackWaLead(modelKey);
+    window.open(waLinkFor(modelKey, includeForm), "_blank", "noopener");
+  }
+  document.querySelectorAll("[data-wa-model]").forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      buyViaWhatsApp(a.getAttribute("data-wa-model"), false);
+    });
+  });
+  var waBuyBtn = document.getElementById("waBuyBtn");
+  if (waBuyBtn) {
+    waBuyBtn.addEventListener("click", function(e){
+      e.preventDefault();
+      buyViaWhatsApp(state.model, true);
+    });
+  }
+  var barWaBtn = document.getElementById("barWaBtn");
+  if (barWaBtn) {
+    barWaBtn.addEventListener("click", function(e){
+      e.preventDefault();
+      buyViaWhatsApp(state.model, true);
+    });
+  }
+
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var btn = this;
+    var done = function(){ btn.textContent = "✓ Resumo copiado"; setTimeout(function(){ btn.textContent = "Copiar resumo do pedido"; }, 2200); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(summaryText()).then(done, done);
+    } else { done(); }
+  });
+
+  render();
+})();
+
 </script>
 </body>
 </html>
