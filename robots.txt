@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caixasjoias.com.br/sitemap.xml

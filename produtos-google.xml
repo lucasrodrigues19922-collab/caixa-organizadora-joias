@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+<title>Caixas de Joias</title>
+<link>https://caixasjoias.com.br</link>
+<description>Produtos premium da Caixas de Joias — frete grátis para todo o Brasil.</description>
+<item>
+<g:id>almofada-shiatsu</g:id>
+<g:title>Almofada Massageadora Shiatsu Casa e Carro Bivolt + 12V</g:title>
+<g:description>Almofada massageadora shiatsu com 2 motores rotativos, esferas que mudam de direção, aquecimento, proteção contra superaquecimento e desligamento automático em 20 minutos. Fonte bivolt para casa e cabo veicular 12V para o carro. Produto de conforto e relaxamento. Frete grátis para todo o Brasil, garantia de 90 dias contra defeito e 7 dias para troca ou devolução.</g:description>
+<g:link>https://caixasjoias.com.br/premium/almofada/</g:link>
+<g:image_link>https://www.utimix.com/wp-content/uploads/2021/07/almofada-massageadora-movimentos-shiatsu-com-cromoterapia-car-e-home-11-800x800.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>179.90 BRL</g:price>
+<g:brand>Caixas de Joias</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping>
+<g:country>BR</g:country>
+<g:service>Frete grátis</g:service>
+<g:price>0.00 BRL</g:price>
+</g:shipping>
+</item>
+<item>
+<g:id>mascara-led</g:id>
+<g:title>Máscara LED Facial de Uso Doméstico</g:title>
+<g:description>Máscara de LED para uso doméstico como parte da rotina de cuidados com a pele em casa. Não é tratamento médico e não substitui acompanhamento dermatológico. Frete grátis para todo o Brasil e 7 dias para troca ou devolução.</g:description>
+<g:link>https://caixasjoias.com.br/premium/mascara/</g:link>
+<g:image_link>https://caixasjoias.com.br/premium/img/mascara-led-a.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>599.00 BRL</g:price>
+<g:brand>Caixas de Joias</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping>
+<g:country>BR</g:country>
+<g:service>Frete grátis</g:service>
+<g:price>0.00 BRL</g:price>
+</g:shipping>
+</item>
+</channel>
+</rss>
