@@ -3,7 +3,7 @@
 <channel>
 <title>Caixas de Joias</title>
 <link>https://caixasjoias.com.br</link>
-<description>Produtos premium da Caixas de Joias — frete grátis para todo o Brasil.</description>
+<description>Produtos da Caixas de Joias — frete grátis para todo o Brasil.</description>
 <item>
 <g:id>almofada-shiatsu</g:id>
 <g:title>Almofada Massageadora Shiatsu Casa e Carro Bivolt + 12V</g:title>
@@ -29,6 +29,60 @@
 <g:image_link>https://caixasjoias.com.br/premium/img/mascara-led-a.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:price>599.00 BRL</g:price>
+<g:brand>Caixas de Joias</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping>
+<g:country>BR</g:country>
+<g:service>Frete grátis</g:service>
+<g:price>0.00 BRL</g:price>
+</g:shipping>
+</item>
+<item>
+<g:id>caixa-acrilico-3-camadas</g:id>
+<g:title>Porta Joia Acrílico com 3 Camadas e Divisórias</g:title>
+<g:description>Organizador em acrílico transparente com 3 camadas e divisórias para brincos, anéis, colares e pulseiras. Mede 24 x 13 x 10 cm e tem interior aveludado. Frete grátis para todo o Brasil, pagamento no Pix ou cartão pelo Mercado Pago e troca por defeito em até 7 dias após o recebimento.</g:description>
+<g:link>https://caixasjoias.com.br/#modelos</g:link>
+<g:image_link>https://caixasjoias.com.br/06.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>89.90 BRL</g:price>
+<g:brand>Caixas de Joias</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:material>Acrílico transparente</g:material>
+<g:color>Transparente</g:color>
+<g:shipping>
+<g:country>BR</g:country>
+<g:service>Frete grátis</g:service>
+<g:price>0.00 BRL</g:price>
+</g:shipping>
+</item>
+<item>
+<g:id>caixa-couro-2-camadas</g:id>
+<g:title>Caixa Organizadora de Joias em Couro com 2 Camadas e Fecho</g:title>
+<g:description>Caixa organizadora em couro com 2 camadas e fecho, espaço para pendurar colares na tampa e compartimentos para anéis, colares, brincos e relógio. Mede 23 x 17,3 x 8,5 cm. Cores preto, branco, rosa e verde, escolhidas no fechamento do pedido. Frete grátis para todo o Brasil, pagamento no Pix ou cartão pelo Mercado Pago e troca por defeito em até 7 dias após o recebimento.</g:description>
+<g:link>https://caixasjoias.com.br/#modelos</g:link>
+<g:image_link>https://caixasjoias.com.br/10.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>99.90 BRL</g:price>
+<g:brand>Caixas de Joias</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:material>Couro</g:material>
+<g:shipping>
+<g:country>BR</g:country>
+<g:service>Frete grátis</g:service>
+<g:price>0.00 BRL</g:price>
+</g:shipping>
+</item>
+<item>
+<g:id>porta-joias-portatil-viagem</g:id>
+<g:title>Porta Joias Portátil para Viagem com Compartimentos</g:title>
+<g:description>Estojo portátil com compartimentos internos para brincos, anéis e pulseiras e aba interna para prender colares durante a viagem. Formato compacto para mala ou bolsa, disponível em 8 cores escolhidas no fechamento do pedido. Frete grátis para todo o Brasil, pagamento no Pix ou cartão pelo Mercado Pago e troca por defeito em até 7 dias após o recebimento.</g:description>
+<g:link>https://caixasjoias.com.br/#modelos</g:link>
+<g:image_link>https://caixasjoias.com.br/14.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>69.90 BRL</g:price>
 <g:brand>Caixas de Joias</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
