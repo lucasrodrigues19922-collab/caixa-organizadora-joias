@@ -92,5 +92,31 @@
 <g:price>0.00 BRL</g:price>
 </g:shipping>
 </item>
+<item>
+<g:id>cafeteira-espresso-portatil</g:id>
+<g:title>Cafeteira Espresso Portátil 3 em 1 Recarregável USB Cápsula e Café Moído</g:title>
+<g:description>Cafeteira espresso portátil 3 em 1 recarregável por USB: cápsulas grandes, cápsulas pequenas e café moído. Copo de 120ml, compacta (8,35 x 24,55 x 8,35 cm), aquecimento em até 200s e extração em cerca de 30s. Frete grátis para todo o Brasil, garantia de 90 dias contra defeito e 7 dias para troca ou devolução.</g:description>
+<g:link>https://caixasjoias.com.br/premium/cafeteira/</g:link>
+<g:image_link>https://casa-vale-a-pena.pages.dev/imagens/cafeteira-espresso-portatil.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>249.90 BRL</g:price>
+<g:brand>Caixas de Joias</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping><g:country>BR</g:country><g:service>Frete grátis</g:service><g:price>0.00 BRL</g:price></g:shipping>
+</item>
+<item>
+<g:id>escova-eletrica-limpeza-9-em-1</g:id>
+<g:title>Escova Elétrica de Limpeza 360º 9 em 1 Kit Premium Cabo Extensor Recarregável</g:title>
+<g:description>Escova elétrica de limpeza 360º 9 em 1 recarregável USB-C, kit premium com cabo extensor e 9 peças intercambiáveis. Motor 25W, até 90 minutos de uso aproximado por carga. Frete grátis para todo o Brasil, garantia de 90 dias contra defeito e 7 dias para troca ou devolução.</g:description>
+<g:link>https://caixasjoias.com.br/premium/escova/</g:link>
+<g:image_link>https://m.media-amazon.com/images/I/61KTz3MugJL._SS500__QL100_.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>149.90 BRL</g:price>
+<g:brand>Caixas de Joias</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping><g:country>BR</g:country><g:service>Frete grátis</g:service><g:price>0.00 BRL</g:price></g:shipping>
+</item>
 </channel>
 </rss>
